@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Natural English"
+  short_description: "Natural email, blog, and sales writing"
+  default_prompt: "Use $write-natural-english to write or revise this in natural, audience-aware English."

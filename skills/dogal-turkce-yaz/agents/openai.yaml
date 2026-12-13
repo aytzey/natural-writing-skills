@@ -1,0 +1,4 @@
+interface:
+  display_name: "Doğal Türkçe Yaz"
+  short_description: "E-posta, blog ve satışta doğal Türkçe yazar"
+  default_prompt: "$dogal-turkce-yaz becerisini kullanarak amacıma, okura ve mecraya uygun; doğal, güvenilir ve özgün bir Türkçe metin yaz ya da metnimi yeniden yaz."

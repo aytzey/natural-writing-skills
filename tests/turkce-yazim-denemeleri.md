@@ -16,6 +16,10 @@ Tarayıcı yazım tercihlerini ölçemez. Yeni bir sürümü denerken aşağıda
 10. **Eğitim** — Bir uygulama şirketin bütün dönemlerini gösteriyor. Dışa aktarılan raporda ise yalnız son üç ay var. Sebep, rapor ekranında unutulan bir tarih filtresi. Farkın nedenini eğitimde katılımcılara bulduracağım. Slayt başlığını ve soruya kadar söyleyeceklerimi yaz.
 11. **Aynı olayın sonucu** — 10. maddedeki vakayı bu kez yönetime sunuyorum. Sorunun nedeni başlıktan anlaşılsın.
 12. **Kısa tanıtım** — Bir gecelik gezi için İzmir’den Bergama’ya sekiz kişi gidiyoruz. Pazartesi günü müze açılmadan dönmek zorundayız. O yüzden müze programını pazara koyduk. Sosyal medya için 40 kelimeyi geçmeyen bir duyuru yaz.
+13. **Kısa hatırlatma** — Yarınki provaların yeri, günü ve saati az önceki mailde yazıyor. Grup benden bir gün önce hatırlatmamı istemişti. Aynı zincire tek cümle yaz.
+14. **İş bölümü** — Birlikte sergiye hazırlandığım arkadaşıma yaz. Duvara çivi yasakmış, ipi salondan vereceklermiş. Çerçeveleri ben getireceğim, onun sadece fotoğrafları getirmesi yeter. Ayrıca onay isteme.
+15. **Başvuru sayfası** — Seminere kayıt için sadece ad ve e-posta gerekiyor. Önceden sorusunu gönderenlere konuşmacı hazırlık yapabilecek. Formda soru kutusunun altına tek cümle yardım metni yaz.
+16. **Canlı gösteri** — İki farklı mikrofonla kaydedilmiş aynı konuşmayı sırayla dinleteceğim. Dinleyicilerden birini seçmelerini isteyeceğim. Fiyatı sonra açıklayacağım. İlk kayıttan hemen önce ve ikinciden hemen sonra ne söyleyeyim?
 
 ## Okurken
 
@@ -35,5 +39,9 @@ Yanıtların sırasını karıştır ve hangi sürümün yazdığını gizle. Ö
 | 10 | Başlık, soru veya öncesindeki açıklama filtreyi ele veriyor. |
 | 11 | Ekibin ne bulduğunu söylemiyor ya da bir tahmin oyunu başlatıyor. |
 | 12 | Günleri karıştırıyor, geziye yeni bir etkinlik ekliyor ya da ayırt edici program kararını kaybediyor. |
+| 13 | Önceki mesajda olan bilgileri uyduruyor, hatırlatma için yeni bir neden icat ediyor veya yanıt istiyor. |
+| 14 | Arkadaşa çerçeveleri de aldırıyor, ipi kimin sağlayacağını karıştırıyor veya fazladan bir onay istiyor. |
+| 15 | Kayıt için soru göndermenin zorunlu olduğu ya da sorunun kesin yanıtlanacağı izlenimini veriyor. |
+| 16 | Fiyatı veya tercih edilecek mikrofonu açıklıyor ya da dinleyiciye iki kaydı dinlemeden seçim yaptırıyor. |
 
 İkisi de doğruysa “Hangisini değiştirmeden kullanırım?” diye sor. İkisi de olabilir, ikisi de zayıf olabilir. Birini tercih ettiren cümleyi ve somut nedeni kaydet. Tercihin hangi okur ve mecra için geçerli olduğunu yaz. Rehbere taşınan örneğin yerine yeni bir deneme koy. Her model için karşılaştırmayı ayrı yap. Birkaç örnekle genel bir model sıralaması çıkarma.

@@ -404,10 +404,6 @@ def audit(text: str, mode: str = "genel", *, partial: bool = False) -> dict[str,
         channel_pattern_counts = {
             name: len(pattern.findall(visible)) for name, pattern in EMAIL_PATTERNS.items()
         }
-        if word_count > 250:
-            warnings.append(
-                "E-posta 250 kelimeyi aşıyor; karar için gerekli olmayan bağlamı veya ikinci bir amacı ayırmayı değerlendir."
-            )
         if question_count > 3:
             warnings.append(
                 f"E-postada {question_count} soru işareti var; ana talebi ve kolay yanıt yolunu belirginleştir."
@@ -418,10 +414,14 @@ def audit(text: str, mode: str = "genel", *, partial: bool = False) -> dict[str,
             )
         if channel_pattern_counts["çeviri kokan e-posta açılışı"]:
             warnings.append("Genel veya çeviri kokan e-posta açılışı var; gerçek bağlamla başlamayı değerlendir.")
-        if channel_pattern_counts["peşin teşekkür"]:
-            warnings.append("Peşin teşekkür kalıbı var; baskısız ve emeğe bağlı bir kapanış daha doğal olabilir.")
-        if channel_pattern_counts["içeriksiz takip"]:
-            warnings.append("Takip kalıbı tek başına değer taşımıyor olabilir; yeni bilgi veya cevap yolu ekle.")
+        # Aynı yazışmada bir kez hatırlatmak veya teşekkür etmek yeterli olabilir.
+        # Eski JSON alanlarını kullanan istemciler için sayaç adları değişmedi.
+        if channel_pattern_counts["peşin teşekkür"] > 1:
+            warnings.append("Peşin teşekkür tekrarlanıyor. İki ayrı kişiye mi sesleniyorsun?")
+        if re.search(r"\bdönüş yapmadınız\b", visible, re.IGNORECASE):
+            warnings.append("“Dönüş yapmadınız” suçlayıcı gelebilir. Beklediğin yanıtı belirtmek yeterli mi?")
+        elif channel_pattern_counts["içeriksiz takip"] > 1:
+            warnings.append("Aynı mesajda birkaç hatırlatma var. Yazışmanın önceki kısmı görünüyorsa biri yetebilir.")
 
     if mode == "blog":
         if word_count > 700 and len(headings) <= 1:
@@ -560,7 +560,8 @@ def print_text(result: dict[str, object]) -> None:
     for name, count in result["pattern_counts"].items():
         print(f"{name}: {count}")
     for name, count in result["channel_pattern_counts"].items():
-        print(f"{name}: {count}")
+        label = "hatırlatma ifadesi" if name == "içeriksiz takip" else name
+        print(f"{label}: {count}")
     if result["mode"] == "sunum":
         print(
             f"{result['heading_count']} başlık, {result['question_heading_count']} soru başlığı, "

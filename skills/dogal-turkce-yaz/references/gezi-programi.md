@@ -10,11 +10,13 @@ Misafirin bir arkadaşına anlatacağı ayrıntıyı bul. Programdaki hangi seç
 
 Bu örnekte yüzmeye izin verildiği ve sürenin yettiği biliniyor. Yalnızca sefer saatlerini biliyorsan plajı veya etkinliği ekleme.
 
-**Kısa bir tanıtımda iki açılışı içinden dene.** Biri rotayı söylesin. Öbürü yolcunun bu geziyi seçmesine sebep olabilecek kararla başlasın. İkisini yan yana oku. Şehir adını değiştirince onlarca tura uyan açılışı ele. Ayrı başlık istenmediyse yazıya doğrudan gir.
+İlk defa gören biri bunun kimin gezisi olduğunu ve nereden nereye gidildiğini anlayabiliyor mu? Görsel, hesap adı veya önceki cümle bu bilgiyi zaten veriyorsa tekrarlamana gerek olmayabilir. Metin tek başına dolaşacaksa marka, hareket yeri, grup ve süre gibi gerekli bilgileri cümlenin içine al. Ayrı başlık istenmediyse yazıya doğrudan gir.
 
-Örneğin bir turun özelliği vapurdan sonra yüzmeye vakit kalmasıysa “Ayvalık’tan yola çıkıyoruz” bilgisi metnin başka bir yerinde de durabilir. Birbirine bağlı kararları birlikte anlat. Gerekirse kronolojiyi boz. Sonunda şehir, hareket yeri, süre ve grup sayısı gibi gerekli bilgileri kontrol et.
+Bazen ilk cümlede rotayı söylemek yeter. İkinci cümleye gelince “Biz niye bu saatte çıkıyorduk?” diye düşün. Bir vapura yetişmek, pazara kapanmadan varmak gibi gerçek bir sebep varsa anlat. Her geziye böyle bir gerekçe arama.
 
 “Vaktimiz bol” gibi bir cümle eklemeden önce saati ve mesafeyi birlikte oku. Bu bilgilerin ne işe yaradığını anlatabiliyorsan duyguyu ayrıca tarif etmene gerek kalmayabilir. Anı, hava, koku veya hayalî misafir sözü icat etme.
+
+[2017 tarihli Sofya yazısında](https://gezginimgezgin.com/sofya-gezi-rehberi-uzak-kaldigimiz-yakin/) tren seçeneğini hesaplarken anlatıcının önce havaalanından gara geçmesi gerekiyor. Bir güzergâhı anlatırken programı değiştiren böyle bir ayrıntıyı ara. Yola çıkış bilgilerini en sona iliştirdiğinde bir dipnot gibi duruyorsa onları programın içine al. Tur sahibinin aktardığı bir konuşmayı, kelimeleri aynen verilmedikçe tırnak içine alma.
 
 ## Tam program, rota ve tur ilanı
 

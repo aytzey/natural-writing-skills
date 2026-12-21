@@ -6,6 +6,8 @@
 
 Ekranın başlığını, seçili filtreyi, son işlemi ve kullanılabilen düğmeleri oku. Okurun ekranda gördüğü bilgiyi tekrar etme. Ekranın görüntüsü veya açıklaması yoksa bir menü yolu, düğme, hata nedeni, zaman, otomatik yeniden deneme ya da kayıt garantisi uydurma.
 
+Kısaltırken okurun kararını etkileyen kapsamı koru. “Borç yok” ile “Vadesi geçmiş borç yok” farklı şeyler söyler. Bir komut belli bir söz yazıldığında çalışıyorsa gerçek sözü göster. [BiP’in 2016 duyurusunda](https://medya.turkcell.com.tr/bulletins/biple-faks-gondermek-cok-kolay/) faksı onaylamak için mesaja hangi cevabın verileceği belirtilmiş. Yeni arayüzde hangi komutun çalıştığını ayrıca kontrol et.
+
 | Bilinen durum | Ekrana uygun örnek | Korunacak ayrım |
 | --- | --- | --- |
 | İlk talep veya görüşme kaydı müşteriyi listede gösteriyor | Bir talep ya da görüşme kaydettiğinizde müşteriyi bu listede görürsünüz. | Müşteri ile müşteriye ait kayıt ayrı şeyler. |

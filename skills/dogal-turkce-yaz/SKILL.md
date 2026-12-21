@@ -5,7 +5,9 @@ description: Türkçe metin yazar, çeviriyi Türkçede yeniden kurar, verilen t
 
 # Doğal Türkçe Yaz
 
-Metni okuyacak kişiyi, o anda ne bildiğini ve ne öğrenmek istediğini düşün. Bir rezervasyonu iptal etmek isteyen misafir, iptal düğmesine basınca iptalin hemen kesinleşip kesinleşmeyeceğini bilmek ister. “İptal süreçlerinizi kolayca yönetin” bu soruyu açıkta bırakır.
+Önce kendi kelimelerinle bir taslak düşün. Karşında gerçekten bu kişi olsa, elindeki bilgilerle ona ne söylerdin? Kullanıcının ağzından çıkmış iyi bir cümle varsa oradan başlayabilirsin. Bir hizmeti anlatacaksan okurun o hizmeti kullanırken başına gelecek şeyi anlat.
+
+Aşağıdaki rehberleri bu taslakta takıldığın yeri çözmek için kullan. Bir örnekte gördüğün hitabı, cümle sırasını, soruyu veya kapanışı sırf rehberde var diye alma. İlk taslak zaten yerindeyse onu ver.
 
 ## Neyi değiştireceğine karar ver
 
@@ -27,7 +29,7 @@ Birden çok kısa metin istenirse her biri için yeniden düşün. Konu satırı
 | Landing page, ürün sitesi, ilk ekran, özellik bölümü, fiyat itirazı, sayfa düğmesi | [Açılış sayfası ve 12 Türkçe örnek](references/acilis-sayfasi.md) |
 | Arayüz, boş liste, hata, bildirim, CRM kaydı, ekip içi satış notu | [Arayüz ve CRM](references/arayuz-ve-crm.md) |
 | Sunum akışı, slayt başlığı, konuşmacı notu, teknik anlatım | [Sunum](references/sunum.md) |
-| E-posta, yanıt, takip, özür, zor haber, kampanya | [E-posta](references/eposta.md) |
+| E-posta, ekip mesajı, yanıt, takip, özür, zor haber, kampanya | [E-posta](references/eposta.md) |
 | Blog, makale, bülten, SEO, haber analizi | [Blog ve bülten](references/blog-ve-bulten.md) |
 | Teklif, reklam, satış e-postası, ürün tanıtımı, itiraz yanıtı | [Satış metni](references/satis-metni.md) |
 | Tur, rota, gezi ilanı, sosyal medyada seyahat duyurusu, otel veya etkinlik tanıtımı | [Gezi programı](references/gezi-programi.md) |
@@ -46,7 +48,9 @@ Doğrulanmış bilgiyi, birinin iddiasını, çıkarımı ve henüz verilmemiş 
 
 ## Teslimden önce
 
-Metni bir kez okurun gözüyle oku. Kim ne yaptı, hangisi bekliyor, okur şimdi ne yapabilir? Taslakla kaynak farklı cevap veriyorsa düzelt. Bir dizi yazdıysan başlıkları, kartları veya mesajları gövdeleri olmadan da oku. Aynı kalıp anlamı gizliyorsa en zayıf tekrarı çıkar. Karşılaştırmayı kolaylaştıran paralelliği koru.
+İlk düşündüğün metinle son hâlini karşılaştır. Bir düzeltme anlamı, sesi veya okumayı iyileştirmediyse geri al. En çok da başa ve sona sonradan eklediğin sözlere bak. Haber verirken karşı tarafa iş çıkarmış, öneriyi kesinleştirmiş veya koşulu silmiş olabilirsin.
+
+Başlıkları ve düğmeleri ayrıca oku. Aynı kalıbın gereksiz tekrarını ayıkla. Karşılaştırmaya yarayan paralelliği koru.
 
 Uzun metinde, slayt dizisinde veya aynı kalıbın tekrarlandığını düşündüğünde terminal ve Python 3 varsa [ritim tarayıcısını](scripts/turkce_ritim_tara.py) kullan. Yolu bu dosyanın bulunduğu klasöre göre çöz. Aşağıdaki komutlar o klasörden çalışır. Dosya yerine `-` ile standart girdiyi kullanabilirsin.
 

@@ -87,7 +87,7 @@ Baymard'ın e-ticaret gözlemleri, eksik ürün bilgisinin terk edilmeye yol aç
 - Üst düzey yöneticide şirket/öncelik bağlamı; uygulayıcı rolde bireysel iş akışı daha ilgili olabilir.
 - İlk soğuk temasta toplantı dayatmak yerine ilgi sormak veya yararlı bir örnek sunmak çoğu zaman daha düşük sürtünmelidir. İlişki ilerlediğinde belirli gün/saat öner.
 - Gong'un güncel yönetici verisindeki 1-4 sözcüklük konu ve 50-100 sözcüklük gövde yalnızca İngilizce, gözlemsel başlangıç değeridir. Esas kural: yeterli ilgili bağlam, sıfır dolgu.
-- İçeriksiz `öne çıkarıyorum`, `görmüş müydünüz?` takipleri yerine yeni kanıt, açıklama veya kolay karar yolu ekle.
+- İlk satış mesajını aynen tekrar etme. Müşteri senden belirli bir tarihte hatırlatmanı istediyse hangi konu olduğunu anımsatman yeterli olabilir.
 
 Müşteri bir itiraz dile getirdiyse önce onu yanıtla. Örneğin yenileme bedelini sorana fiyatı ve koşulunu söyle. Soru ancak yanıt için gerekli bir bilgi eksikse işe yarar. Her mesajı yeni bir soruyla bitirme.
 

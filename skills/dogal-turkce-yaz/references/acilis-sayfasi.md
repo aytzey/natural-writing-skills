@@ -14,6 +14,24 @@ Okurun satın almadan önce bir iş arkadaşına ne soracağını düşün. “R
 - Düğmenin hedefini kontrol et. Arama başlıyorsa “Bizi arayın”, form açılıyorsa “Demo talep et”, video oynuyorsa “Demoyu izle” uygun olabilir. Üslubu ve mevcut arayüz dilini koru. Hedef belirsizse deneme veya randevu sözü verme.
 - Uzun sayfada sonraki bölümün yeni bir soruya yanıt vermesini bekle. Bir ekran görüntüsü neyin değiştiğini zaten gösteriyorsa yanına yalnızca gözden kaçabilecek ayrıntıyı yaz. Aynı düğmeyi ancak okur kararını orada da verebilecekse tekrarla.
 
+## Sayfayı okuyacak kişi hangi kararı veriyor?
+
+Bir özelliği anlatan sayfada, ürünü kullananla satın alma kararını veren kişi farklı olabilir. İşlemi yapanın bütün adımlarını müdüre tarif etmeden önce o kişinin bilmek istediği sonucu ara. Bunu anlamanın bir yolu ürünü bir adım erken durdurmak. O anda yapılmış olan ne, hâlâ bekleyen ne? Başlık ikincisini de olmuş gibi gösteriyorsa değiştir.
+
+Örnek bir matbaa sayfasında okurun asıl derdi tasarımı onaylayana kadar baskının başlamaması olsun. “Baskı sürecinizi yönetin” çok genel. “Baskı sizin onayınızla başlar” ise matbaanın gerçekten ne zaman işe başladığına bağlı. Onaydan sonra ayrıca ödeme gerekiyorsa “Siz onaylamadan baskıya geçmiyoruz” daha doğru olabilir. Her koşulu aynı cümleye sığdırmak yerine başlığın verdiği sözü denetle.
+
+- [Kolay İK’nın izin takviminde (2020)](https://kolayik.com/blog/izin-turu-adlarinin-takvimde-gorunmesi) tek bir izin türünün gizlenebilmesi yöneticinin kararını etkileyebilir. Taslağın sonuna veya paranteze saklanmış böyle bir ayrıntı var mı?
+- [Google Play Kitaplar duyurusunda (2013)](https://blog.google/intl/tr-tr/sirket-haberleri/toplumsal-yardim-girisimler/2013_11_google-play-kitaplar-uygulamas-artk/) cihaz değiştiren okur kitabını kaldığı yerden sürdürebiliyor. Özellik listesini okurun işine yarayacak bir cümleye çevirirken buradaki gibi iki anı birbirine bağlayabilirsin.
+- [2014 Ankara](https://railsgirls.com/ankara) ve [2018 İstanbul](https://djangogirls.org/ru/istanbul7/) atölyelerinde bilgisayar getirmek farklı koşullara bağlı. Okur bir tavsiyeyi şart sanarsa kaydolmaktan vazgeçebilir.
+
+Bu örnekler dönemin metinlerinden. Yeni ürünün işleyişini verilen bilgiden öğren.
+
+## Başlığı en son bir de okura söyle
+
+“Akşam kasayı kimin kapattığını nereden bileceğim?” bir işletmecinin aklına gelebilecek bir soru. Taslağın başında bu soruyu ona geri soruyorsan ürünün cevabını da dene. “Gün sonu raporunda kasayı kimin kapattığını görürsünüz.” Bazen “Kasayı kim kapattı?” daha iyi bir başlık olur. Altında gerçek bir rapor örneği görünüyorsa okur cevabı orada bulur.
+
+Konuya uzak birine yalnız başlığı ve düğmeyi okut. Kim, neye bakmak için tıklıyor? İkisi de okura sesleniyorsa biri “sen”, diğeri “siz” demesin. Bir işi anlatırken sürekli aynı unvanı tekrarlıyorsan iki fiili aynı kişiye bağlamayı dene. “Kasiyer fişi okutur. Kasiyer tutarı görür.” yerine “Fişi okutan kasiyer tutarı görür.” diyebilirsin. İkinci işi başka biri yapıyorsa adı kalsın.
+
 ## İlk taslağın neden sıradan kaldığını bul
 
 Ürün hakkında en çok şey söyleyen kelimeyi ara. Bir terzi için “ölçü”, “prova” ve “tadilat” birbirinin yerine geçmez. Müşterinin kullandığı günlük bir söz meseleyi daha iyi anlatıyorsa o sözü koru. Özgün bir ifade uğruna sektörün bildiği terimi silme.

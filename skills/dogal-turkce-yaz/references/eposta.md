@@ -1,123 +1,73 @@
-# E-posta rehberi
+# E-posta ve ekip mesajı
 
-Bu dosyayı kişisel veya profesyonel e-posta, yanıt, takip, zor haber, özür, soğuk erişim ya da kampanya e-postası yazarken oku. Amaç yalnızca "profesyonel" görünmek değil; gönderenin sesini, ilişkiyi ve alıcının vereceği kararı korumaktır.
+Önce son konuşmayı hatırla. Karşındaki sana bir soru sormuşsa cevabı ne? Ayrılırken bir şeyi sen mi üstlenmiştin? Bir karar vermek için ondan haber mi bekliyorsun? Aranızda henüz böyle bir konuşma yoksa varmış gibi yazma.
 
-## Bir konuşma zaten başladıysa
+## Aynı dosyayı kime yolluyorsun?
 
-Alıcının önceki mesajını veya görüşmede kullandığı ifadeyi bul. Sizin aranızda adı konmuş bir konuyu ona baştan tanıtma. Masadan kalkarken söyleyemediğin şeyi ertesi gün nasıl yazardın? Gönderenin örneği varsa hitabını, fiillerini ve kapanışını izle. Bir önceki mesajın kelimelerini sırf benzesin diye yeni mesaja taşıma.
+Aşağıdaki yazışmalar temsili. Birisi az önce senden geçen ayın listesini istemiş.
 
-Örneğin bir müşteri toplantıda eski faturalarına nereden ulaşacağını sormuş. Görüşme sonunda bağlantıyı bulup yazıyorsun.
+> Geçen ayın listesi ekte.
 
-> **Geçen yılın faturaları**
+Bir başkası listeye bakıp kaç kişilik araç tutacağına karar verecek. İki kişi henüz cevap vermedi. O zaman şu ayrıntı önemli.
+
+> Listeyi ekledim. Son iki kişiden henüz haber alamadım, onları da hesaba katarsak 16 kişi oluyoruz.
+
+Diğer ayrıntılar aynı kalabilir. İkinci maili kısaltmak uğruna 16 kişiyi kesinleşmiş gibi gösterme. İlkine de sırf sıcak dursun diye bir plan ekleme.
+
+## Birlikte yürüttüğünüz iş
+
+Karşındaki hangi noktaya kadar biliyordu? Oradan beri ne değiştiğini yaz. Bir tercih yapıldıysa okuru ilgilendiren gerekçe kalsın. “Ben hallederim” diyeceğin yerde, tam olarak neyi üstlendiğini biliyorsan söyle. Kısa bir bilgi verirken kimin ne yapacağını listelemek gerekmeyebilir.
+
+> Elif selam,
 >
-> Ece Hanım merhaba,
->
-> Toplantıda aradığımız sayfayı buldum. Geçen yılın faturalarını [buradan] indirebilirsiniz.
->
-> Can
+> Matbaa bu boyda zarf basamıyormuş. Davetiyeyi biraz küçültünce ellerindeki zarfa sığıyor, ben de öyle yaptım. Sen bir adreslere bakabilir misin? Baskıya ben götürürüm.
 
-Burada “fatura süreçlerine ilişkin bilgilendirme” yazmak iki kişinin konuştuğu konuyu bulanıklaştırır. Örnekteki bağlantı yer tutucu. Gerçek bağlantıyı yalnızca verilmişse ekle.
+Merak edip sorulacak bir şeyi önceden söylemek bazen inceliktir. Bunu yapmak için muhatabın duygusunu, daha önce verdiği bir sözü veya sizin adınıza alınmış bir kararı uydurma. İzin, gecikme ve hafta sonu gibi bilgilerin okurun işini nasıl etkilediğini düşün.
 
-- Alıcının bir hafta sonra gelen kutusunda ne arayacağını düşün. Ek gönderiyorsan ekin adını veya içeriğini konuya al. “Çizelge güncelleme örneğiyle mesai yönetimi” bir eğitim başlığına benziyor. İki kişinin üzerinde çalıştığı dosya için “Mayıs nöbet çizelgesi” yeter.
-- Ortak bir anımsatmayı kısa tut. “Dün gösteremediğim kısmı kaydettim” dediysen sonraki cümlede yeniden “gösterdim” demek yerine alıcının orada neye bakacağını söyle. Özneyi ve nesneyi karıştırma. Görevli kayıp valizi mi gördü, kayıp valiz bildirimini mi?
-- Birlikte bir şey yapmayı öneriyorsan öneriyi tek seferde anlaşılır kıl. “Perşembe birlikte bakalım mı?” çoğu durumda yeter. Arkasına aynı anlama gelen bir uygunluk sorusu ekleme.
-- Gönderenin iç notunu, karşı tarafın kusuru gibi yüzüne vurma. “Ekibiniz yine unutmasın diye” gibi bir ifade, toplantıda birlikte ele alınan bir sorunu suçlamaya çevirebilir.
+## Bir cevap gerekiyorsa
 
-## İlk kez yazıyorsan
+Önce yanıt gerekip gerekmediğine karar ver. İki durumu karşılaştır.
 
-Aranızdaki ilişkiyi, neden şimdi yazdığını ve karşı taraftan bir şey isteyip istemediğini belirle. Yakınlık, tanışıklık, önceki konuşma, başarı, ihtiyaç veya aciliyet uydurma. İmza bilgisi verilmediyse isim icat etme. Alıcının ilk okumada ne hakkında yazdığını anlayabilmesi yeter.
+> Bugün kargoya veriyorum. Başka bir adrese gidecekse öğlene kadar haber verir misiniz?
 
-## Bir şey istiyorsan
+> Hangi adrese göndereyim? Öğlene kadar yazarsanız bugün kargoya verebilirim.
 
-- Tek bir ana istek kullan. Birden çok bağımsız iş varsa numaralandır.
-- Eylemi, kişiyi, mutlak tarihi, saati, saat dilimini ve biçimi gerektiği ölçüde açıkça yaz: `Taslağı 13 Ağustos Perşembe 15.00'e kadar Word üzerinde yorumlayabilir misiniz?`
-- Talebin gerekçesi alıcının önceliklendirmesine yardım ediyorsa bir cümleyle söyle.
-- Gerçek bir seçenek varsa çıkış yolu ver: `Bu hafta mümkün değilse haber vermeniz yeterli.`
-- Ek veya bağlantıyı, işe yaradığı cümlede an.
-- Listeden yararlanmak işi kolaylaştırıyorsa kullan. Kısa yazışmalarda düz metin yeter.
+İlkinde adres zaten belli. İkincisinde karşı taraf yazmazsa kargo bekler. Birinci kişiden bir de adresi doğrulamasını istersen ona yeni iş çıkarmış olursun. İkincisine “Adresi değiştirmek isterseniz yazın” dersen de hiç bilmediğin bir adres varmış gibi konuşursun.
 
-Alıcıdan zor bir şey istiyorsan gerekçeni açıkla ve yanıt vermesine alan bırak. Yerleşik bir samimiyet varsa konuştuğunuz dilde yaz.
+- Yanıta göre ne yapacağın belliyse ve bilmek işe yarıyorsa söyle. Yapamayacağın bir kolaylık teklif etme.
+- Zahmetli bir şey istiyorsan gerekçen ve gerçekten mümkün olan seçenekler kabalıktan kaçınmana yardım eder. Rica eklerini üst üste yığmana gerek yok. Yerleşik bir nezaket kalıbını da sırf uzun diye kesme.
+- Birkaç kişi veya farklı tarihler varsa karışabilecek işleri ayır. Saat, gün, saat dilimi, para birimi, biçim ve dosya adını gerektiği kadar açık yaz.
+- Okurdan bir şey beklenmiyorsa mesajın görüşme isteğiyle veya soruyla bitmesi gerekmiyor.
 
-## Konu satırı ve ön izleme
+## Hitap, konu ve ek
 
-Konu satırı mesajın görevini saklamasın:
+Yazışmada kullanılan hitabı izle. “Merhaba” ile başlayan bir mailin sonunda “İyi çalışmalar” yazılabilir. Yakın bir arkadaşına yazarken bir dosya için “ektedir” de diyebilirsin. Aynı metindeki gündelik ve resmî sözleri ancak aralarındaki geçiş ilişkiye ters düşerse değiştir. İsim, unvan ve imza uydurma.
 
-- `12 Ağustos görüşmesi: saat onayı`
-- `Sözleşme taslağı için iki soru`
-- `Mayıs raporu — cuma onayı`
+Yeni konuda alıcının bir hafta sonra arayacağı adı düşün. “Mart kira dekontu” çoğu zaman yeter. Yanıt verirken konu değişmediyse mevcut başlığı koru. Gönderilmemiş bir mesajda sahte yanıt işareti kullanma.
 
-Varsayılan olarak 3-9 sözcük ve yaklaşık 60 karakter içinde kalmayı dene; açıklık gerektiriyorsa sınırı aş. Bunlar Mailchimp'in geniş kampanya verisinden gelen yumuşak başlangıç değerleridir, Türkçe bire bir yazışma yasası değildir. Boş konu, sahte `Re:`, açıklamasız `Acil`, tamamı büyük harf, art arda ünlem ve görevi gizleyen merak oyunu kullanma.
+Ek, bir sorunun yanıtıysa dosyanın o soruyla ilgisini kur. Bir özelliğini, uzunluğunu, adını ve ekte olduğunu art arda dört kısa cümleyle sayma. Gönderenin ne yaptığını ve alıcının dosyada neye bakacağını anlatan tek bir cümle bazen hepsini taşır. Alıcıya ait örneği gönderenin buluşu gibi gösterme. Öneri veya soru alıcıdan geldiyse onun kullandığı ismi hatırlat. Açıklarken o kişinin neye bakacağını unutma.
 
-Kampanya e-postasında ön izleme metni konu satırını tekrar etmesin; vaadi tamamlasın ve önemli bilgiyi başa alsın. Açılma oranını tek başarı ölçüsü sayma. Yanıt, tamamlanan görev, nitelikli görüşme, abonelikten çıkma ve şikâyet gibi sonraki sonuçları birlikte değerlendir.
+Örneğin bir görüşmede yeri bulunamayan bir sayfa için “Toplantıda aradığımız sayfayı buldum. Geçen yılın faturalarını buradan indirebilirsiniz.” demek yeterli olabilir. Bağlantı verilmişse “buradan” sözüne bağla. Okurun orada ne gördüğünü bilmek, çoğu zaman gönderenin ne hazırladığını bilmekten yararlı. İkiniz de dosyayı biliyorsanız bu açıklama bile gerekmeyebilir.
 
-## Türkçe hitap ve ses
+## Bir kez daha yazarken
 
-Hitabı ilişki, güç farkı, yük, hassasiyet ve yazışmanın yerleşik tonundan seç:
+Aynı zincirde konu ve saat hemen alttaysa kısa bir hatırlatma yetebilir. Aradan zaman geçmiş veya yeni biri katılmışsa tek başına anlaşılacak kadarını geri koy. Karşı tarafın neden cevap vermediğini bilmiyorsan açıklama uydurma. Hatırlatmaya yeni bir satış vaadi, yapay aciliyet veya ikinci bir iş ekleme.
 
-- Tanımadığın profesyonel alıcıda varsayılan: `Merhaba Ayşe Hanım,` ve `siz`.
-- Yüksek resmiyet veya resmî başvuru: bağlama uygun unvan ve soyadı.
-- Tanıdık çalışma arkadaşında: mevcut yazışmayı ve kurum kültürünü izle.
-- Kişisel ilişkide: yerleşik `sen/siz` biçimini koru; birden bürokratikleşme.
-
-Hitap, iyelik ve fiil çekimini metin boyunca tutarlı tut. Türkçede özne doğal olarak düşebilir; göndereni veya eylem sahibini belirsizleştirmediği sürece her cümlede `ben`, `biz`, `siz` tekrarlama.
-
-Gönderene gerçekten ait değilse şu tür dolguları çıkar:
-
-- `Umarım bu e-posta sizi iyi bulur.`
-- `Sizinle iletişime geçiyor olmaktan mutluluk duyuyorum.`
-- `Bu bağlamda değerli görüşlerinizi...`
-- yinelenen `nazik`, `kıymetli`, `öncelikle`, `memnuniyetle`
-- sıradan iş e-postasında `Gereğini arz ederim.`
-
-`Şimdiden teşekkürler`i otomatik kapanış yapma. Bir deneyde İngilizce eşdeğeri kibar algılansa da alıcının çabasını düşürdü. Gerçek emeğe teşekkür et veya `Değerlendirdiğiniz için teşekkür ederim` gibi baskısız bir kapanış seç.
-
-## Takip e-postası
-
-Mümkünse aynı yazışma zincirini sürdür. Takip, tek başına da cevaplanabilir olsun:
-
-1. Hangi işin takip edildiğini bir cümlede anımsat.
-2. İstenen kararı veya eylemi yeniden açıkla.
-3. Varsa gerçek yeni bilgiyi veya tarihi ekle.
-4. Kolay bir yanıt yolu ver.
-
-İçi boş `Hatırlatmak istedim`, suçlayan `Dönüş yapmadınız` veya sahte aciliyet kullanma. Yeni bir değer, açıklama ya da karar yolu ekle. Yanıt süresi kararlaştırılmadıysa 2-5 iş günü yalnızca kaba bir sezgidir; ilişki ve bağlam üstün gelir.
+İki eski yazışmayı karşılaştır. [GNU Pardus toplantısında (2013)](https://groups.google.com/g/gnupardus/c/B_1rlYeTSmg) saat ve yer önceki mesajda duruyor. [Debian çeviri listesinde (2007)](https://lists.debian.org/debian-l10n-turkish/2007/01/msg00017.html) ise soruyu soranın elindeki kaynağın eski olduğunu söylemesi cevap verecek kişinin işine yarıyor. Aynı uzunlukta olmaları için bir sebep yok.
 
 ## Zor haber ve özür
 
-Zor haberi uzun bir nezaket perdesinin arkasına saklama:
+Ne olduğunu, kimi nasıl etkilediğini ve gerçekten ne yapabileceğini söyle. Hata sendeyse neyi yanlış yaptığını gizleme. “Yanlış anlaşıldıysam” diye başlayan bir özrü sorumluluktan kaçmak için kullanma. Kesin tarihi bilmiyorsan telafi sözü verme. Hassas bir konuyu yazarken kimlerin okuyacağını da hesaba kat.
 
-1. Durumu kısaca tanı.
-2. Gerekli olgusal nedeni ver.
-3. Kararı veya sorunu açıkça söyle.
-4. Etkisini kabul et.
-5. Mümkünse onarım, destek veya sonraki adımı sun.
+## İlk temas ve kampanya
 
-Gerçek özür; hatayı adlandırır, sorumluluk alır, etkisini tanır ve onarımı söyler. `Yanlış anlaşıldıysam özür dilerim` ya da faili saklayan edilgen yapı kullanma. Sağlık, güvenlik, işten çıkarma veya ilişkiyi tehdit eden hassas konularda canlı görüşme önerip yazılı özeti kısa tutmak daha doğru olabilir.
+İlk kez yazıyorsan alıcının seni nereden tanıyacağını veya hangi iş için yazdığını anlaması yeter. İlgi gösterdiğini, bir sorunu olduğunu ya da daha önce görüştüğünüzü varsayma. Soğuk satışta [satış rehberini](satis-metni.md) de kullan. Birine istediği belgeyi göndermekle satış görüşmesi istemeyi karıştırma.
 
-## Soğuk erişim ve kampanya
+Kampanyada konu ve ön izleme metnini birlikte oku. Ön izleme satırına okura yarayacak başka bir bilgi sığıyor mu? Açılmanın yanı sıra yanıtı, işlemin tamamlanmasını, abonelikten çıkmayı ve şikâyetleri de dikkate al. Ticari iletilerde izin, gönderen kimliği ve ret yolu için güncel yetkili kaynaklara başvur. Metin yazma izni gönderim izni vermez.
 
-Soğuk B2B e-postasında [satış rehberini](satis-metni.md) de oku. Başlangıç omurgası:
+## Gönderenin gözüyle son okuma
 
-1. Doğrulanmış ve teklifle ilgili tek bağlam sinyali
-2. Kesin teşhis değil, ihtiyatlı bir sorun veya fırsat hipotezi
-3. Somut değer, mekanizma veya kanıt
-4. Aşamayla uyumlu, düşük sürtünmeli çağrı
-
-İlk mesajda toplantıyı dayatmak yerine ilgi sormak veya yararlı bir örnek sunmak çoğu zaman daha uygundur. Gong'un İngilizce ve gözlemsel verileri yönetici e-postalarında 50-100 sözcük, genel soğuk erişimde kabaca 30-150 sözcük ve 3-4 cümlelik yoğun metinleri yararlı başlangıç hipotezleri olarak gösterir. Bu sayıları amaç değil, test edilecek varsayım say.
-
-Türkiye'deki ticari elektronik iletilerde izin, gönderen kimliği ve kolay ret yolu güncel resmî kurallara göre doğrulanmalı; metin yazmak gönderim izni vermez. Toplu ya da hedefli gönderimde İYS, KVKK ve Ticaret Bakanlığı gerekliliklerini kontrol et.
-
-## Teslim öncesi denetim
-
-- Her kişisel bilgi kullanıcıdan mı geldi veya güvenilir kaynaktan mı doğrulandı?
-- Ad, unvan, kurum, tarih, saat, bağlantı ve ek doğru mu?
-- `sen/siz`, hitap ve kapanış tutarlı mı?
-- Ana istek bir okumada anlaşılır ve kolayca yanıtlanabilir mi?
-- Aciliyet gerçek mi; alıcının yükü ve çıkış yolu dürüstçe görünüyor mu?
-- Metin gönderenin sesi mi, evrensel bir kurumsal şablon mu?
-- Zor haber açık ama insani mi?
-- İlk telefon ekranı yeterli bilgi taşıyor mu?
-- Ticari e-postanın hukuki dayanağı ve ret yolu doğrulandı mı?
+Ad, hitap, ek, bağlantı, gün ve saati karşılaştır. Söylenenden fazla bir söz verdin mi? Sonradan eklediğin nezaket cümlesi bu kişinin yazışmalarına uyuyor mu? Aynı teklifi önce cümleyle, sonra soruyla bir daha yaptıysan birini kaldır. İstenen biçime uy. Yalnızca gövde istendiğinde konu ekleme.
 
 ## Araştırma dayanakları ve sınırlar
 

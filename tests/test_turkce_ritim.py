@@ -129,5 +129,27 @@ class ArayuzTest(unittest.TestCase):
         self.assertIn("selftest ok", process.stdout)
 
 
+class EpostaTest(unittest.TestCase):
+    def test_tek_hatirlatma(self):
+        result = audit("Yarınki toplantıyı sadece hatırlatmak istedim.", "eposta")
+        self.assertEqual(result["channel_pattern_counts"]["içeriksiz takip"], 1)
+        self.assertEqual(result["warnings"], [])
+
+    def test_tesekkur_ve_tekrar(self):
+        once = "Şimdiden teşekkürler."
+        self.assertEqual(audit(once, "eposta")["warnings"], [])
+        result = audit(once + " Peşinen teşekkür ederim.", "eposta")
+        self.assertTrue(any("teşekkür tekrarlanıyor" in w for w in result["warnings"]))
+
+    def test_suclama(self):
+        result = audit("Henüz dönüş yapmadınız.", "eposta")
+        self.assertTrue(any("suçlayıcı" in w for w in result["warnings"]))
+
+    def test_uzunluk_tek_basina_kusur_sayilmaz(self):
+        result = audit(" ".join(f"ürün{i}" for i in range(270)), "eposta")
+        self.assertGreater(result["words"], 250)
+        self.assertEqual(result["warnings"], [])
+
+
 if __name__ == "__main__":
     unittest.main()

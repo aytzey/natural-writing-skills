@@ -14,6 +14,14 @@ Bir örneği yalnızca benzer bir durum için kullan. Kurucunun ekip sohbetiyle 
 | Müşteriden toplantı saatini değiştirmesini istiyorsun | Bugünkü toplantıyı 14.00’ten 15.00’e alabilir miyiz? | Önceki saat ve onay ihtiyacı görünür. |
 | Davet güncellendi | Toplantı bugün 15.00’te. Daveti güncelledim. | Değişiklik tamamlandı. |
 
+## İki cümle arasında ne oldu?
+
+Birinin anlattıklarını sıraya dizmek kolay. Asıl kayıp çoğu zaman iki cümle arasındaki bağda olur. Bir arkadaşın “Yedek anahtar sende mi, ona göre çilingir çağıracağım” dediyse ikinci yarıyı atmak soruyu kısaltır ama neden hemen cevap beklediğini gizler. “Yedek anahtar sende mi? Çilingir çağıracağım.” ise kararı verilmiş gibi gösterir.
+
+Taslağı gözden geçirirken biri sana olanı anlatıyormuş gibi dinle. Sebep, tereddüt veya karşı teklif ayrı birer duyuru gibi mi duruyor? Gerekirse birleştir. Bazen de açıklamayı şimdilik kesmek gerekir. Sürprizi dinleyiciye bulduracaksan, kullanıcı sana sonucu söyledi diye girişe taşıma.
+
+Bir insanın kendi yazısında sevdiği yer bir ara söz, bir itiraz, hatta alıcının işini azaltan son cümle olabilir. Bir metni kısaltmadan önce bu cümleyi bul. Bütün metinlere parantez, konuşma kusuru, espri veya aynı bağlacı ekleyerek üslup taklidi yapma.
+
 ## Cümleyi Türkçede yeniden kur
 
 **Kimin ne yaptığını bul.** “Talebinizin değerlendirmeye alınması sağlandı” cümlesinden işin başlayıp başlamadığı anlaşılmıyor. Talep sırada bekliyorsa “Talebiniz sırada”, inceleme başladıysa “Talebinizi inceliyoruz” yaz. Gönderenin kimliği bilinmiyorsa edilgen bir cümle doğru olabilir.

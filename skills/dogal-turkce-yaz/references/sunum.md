@@ -15,6 +15,14 @@ Bir ekip yaşanan olaya göre karar verecekse dinleyiciyi o ana götür. O ana k
 
 **Soruya kadar olan metni tek başına oku.** Başlık, kod satırı, görsel altı veya konuşmacının bir önceki cümlesi aranan hatayı işaret ediyor mu? İpucunun dozunu istenen alıştırmaya göre ayarla. Dinleyiciye sorulacak soruda dur. Çözüm de istendiyse cevabı ayrı tut ve yalnızca katılımcılar yanıtladıktan sonra göster. Kullanıcı özellikle hatalı kodu inceletmek istiyorsa kodu göster, hatalı kısmı önceden işaretleme.
 
+## Söz kime geçiyor?
+
+“Bir tahmin alalım” dedikten sonra cevabı sen veriyorsan katılımcı ne yapacak? Bazen yüzlerce ihtimal arasından bir kusuru buldurmak istersin. Önce nelerin aynı kalacağını belirtmek düşünmeye yer açabilir. Bazen de her türlü öneriyi duymak istersin. O zaman soruyu daraltma. Oturumun amacına bak. Başlığı okumadan yalnız seni dinleyen biri de neyin denendiğini ve şimdi ondan ne istediğini anlasın.
+
+- [Ali Nesin’in Oyunlar (II) yazısında (1994)](https://www.matematikdunyasi.org/1994/05/oyunlar-ii/) okurun ilk tahmini tartışmanın parçası. Kendi örneğinde dinleyicinin tahminini hangi anda alabilirsin?
+- [Barış Özcan’ın hafıza gösteriminde (2017)](https://www.barisozcan.com/yazi/sherlockun-hafiza-sarayi-nasil-yapilir-mekan-metodu/) videoyu geri sarma ihtimali konuşmanın bir parçası. Canlı gösteride dinleyicinin gerçekten yapabileceği bir şey seç.
+- [Fatih Hayrioğlu’nun CSS yazısında (2017)](https://fatihhayrioglu.com/css-ile-resim-oranini-koruyarak-sigdirma/) önce eski yöntemi görüyoruz. Ekip de eski çözümü kullandıysa yeni yöntemin ne işe yaradığını oradan anlatmayı dene. Kişisel deneyim uydurma.
+
 ## Başlıkları gövdeden ayrı oku
 
 Başlıkları sırayla yan yana getir. Birbirini izleyen slaytlarda örnek mi ilerliyor, deneyin sonucu mu değişiyor, ekip bir karar mı verecek? Başlık o değişikliği taşısın. Dinleyicinin cevabını beklediğin bir yerde soru çok işe yarayabilir. Her slayt aynı soruyu başka kelimelerle soruyorsa örneği, sonucu veya verilmesi gereken kararı öne çıkar.

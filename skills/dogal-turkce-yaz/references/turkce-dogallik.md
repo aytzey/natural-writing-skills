@@ -22,9 +22,13 @@ Bir örneği yalnızca benzer bir durum için kullan. Kurucunun ekip sohbetiyle 
 
 **Bilinen bilgiden yenisine geç.** “Onunla bunu paylaştık” iki kişiden söz edilen bir paragrafta belirsiz kalır. “Teklifi Ece’ye gönderdik” yeter. Sonraki cümlede hâlâ aynı kişiden söz ediyorsan adını tekrar tekrar yazman gerekmez.
 
+**Bazı kelimeler kısalınca anlam kayar.** “Servis müdürü iptali gördü” cümlesinde gerçekte ne gördü? Müşterinin iptal isteğini görmüş olabilir. Sipariş hâlâ geçerliyse “istek” kelimesini geri koy. Bir metni sadeleştirirken bu tür ayrımları taşıyan küçük sözcükler en son çıkarılacaklar arasındadır.
+
+**Aynı kelime, aynı işi mi yapıyor?** “Müşteriler taksit isteyince taksit yapmamız gerekti” konuşma diline yakın görünüyor ama ikinci yarısı hiçbir şey anlatmıyor. Yalnız artan talepleri biliyorsan “Son zamanlarda taksit soran çok oldu” yeter. Ortada gerçek bir karar veya sonucu değiştiren terim varsa onu koru.
+
 **Vurguyu kontrol et.** “Yalnız müdür indirimi onaylayabilir” ile “Müdür yalnız indirimi onaylayabilir” farklı yetkiler anlatır. “Yalnız”, “henüz”, “yeniden”, “bile” gibi küçük sözcüklerin yerini koru. Türkçedeki kişi, zaman ve olasılık ekleri de aynı dikkati ister.
 
-**İyi bir kısaltmayı bozma.** “Fatura ektedir.” bağlamı bilinen resmî bir yanıtta yeterli olabilir. “Geri almak için ‘vazgeç’ yazın.” gibi bir yönergede komutu ve işleyen ifadeyi koru. “Kendinize özgü deneyimin keyfini çıkarın” gibi bir cümleyi çıkardığında hiçbir bilgi kaybolmuyorsa yenisini yazmak zorunda değilsin.
+**İyi bir kısa cümleyi bozma.** “Fatura ektedir.” bağlamı bilinen resmî bir yanıtta yeterli olabilir. “Geri almak için ‘vazgeç’ yazın.” gibi bir yönergede komutu ve işleyen ifadeyi koru. “Kendinize özgü deneyimin keyfini çıkarın” gibi bir cümleyi çıkardığında hiçbir bilgi kaybolmuyorsa yenisini yazmak zorunda değilsin.
 
 ## Metni yan yana oku
 

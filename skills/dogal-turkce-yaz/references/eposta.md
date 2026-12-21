@@ -2,44 +2,41 @@
 
 Bu dosyayı kişisel veya profesyonel e-posta, yanıt, takip, zor haber, özür, soğuk erişim ya da kampanya e-postası yazarken oku. Amaç yalnızca "profesyonel" görünmek değil; gönderenin sesini, ilişkiyi ve alıcının vereceği kararı korumaktır.
 
-## Önce mesajın işini belirle
+## Bir konuşma zaten başladıysa
 
-Taslağa geçmeden önce şunları çöz:
+Alıcının önceki mesajını veya görüşmede kullandığı ifadeyi bul. Sizin aranızda adı konmuş bir konuyu ona baştan tanıtma. Masadan kalkarken söyleyemediğin şeyi ertesi gün nasıl yazardın? Gönderenin örneği varsa hitabını, fiillerini ve kapanışını izle. Bir önceki mesajın kelimelerini sırf benzesin diye yeni mesaja taşıma.
 
-- Alıcı kim, gönderenle ilişkisi ve göreli konumu ne?
-- Mevcut hitap `sen` mi `siz` mi? Önceki yazışmanın tonu nasıl?
-- E-postanın tek temel amacı ve istenen bir sonraki hareket ne?
-- Alıcının karar vermesi için hangi bağlam, tarih, dosya veya bağlantı gerekli?
-- İstenen şey ne kadar zahmetli, hassas ya da acil?
-- Kişiselleştirme için hangi olgular gerçekten doğrulanmış?
-- Mesaj kişisel, rutin iş, talep, takip, zor haber, soğuk satış veya kampanya türlerinden hangisi?
+Örneğin bir müşteri toplantıda eski faturalarına nereden ulaşacağını sormuş. Görüşme sonunda bağlantıyı bulup yazıyorsun.
 
-Yakınlık, ortak tanıdık, önceki konuşma, alıcının başarısı, şirket sorunu, tarih veya aciliyet uydurma. Kritik bir bilgi eksikse kısa bir soru sor; taslak yine de işe yarayacaksa `[tarih]`, `[bağlantı]` gibi görünür yer tutucu kullan.
+> **Geçen yılın faturaları**
+>
+> Ece Hanım merhaba,
+>
+> Toplantıda aradığımız sayfayı buldum. Geçen yılın faturalarını [buradan] indirebilirsiniz.
+>
+> Can
 
-## Rutin e-posta omurgası
+Burada “fatura süreçlerine ilişkin bilgilendirme” yazmak iki kişinin konuştuğu konuyu bulanıklaştırır. Örnekteki bağlantı yer tutucu. Gerçek bağlantıyı yalnızca verilmişse ekle.
 
-Çoğu mesaj için şu sırayı başlangıç noktası al:
+- Alıcının bir hafta sonra gelen kutusunda ne arayacağını düşün. Ek gönderiyorsan ekin adını veya içeriğini konuya al. “Çizelge güncelleme örneğiyle mesai yönetimi” bir eğitim başlığına benziyor. İki kişinin üzerinde çalıştığı dosya için “Mayıs nöbet çizelgesi” yeter.
+- Ortak bir anımsatmayı kısa tut. “Dün gösteremediğim kısmı kaydettim” dediysen sonraki cümlede yeniden “gösterdim” demek yerine alıcının orada neye bakacağını söyle. Özneyi ve nesneyi karıştırma. Görevli kayıp valizi mi gördü, kayıp valiz bildirimini mi?
+- Birlikte bir şey yapmayı öneriyorsan öneriyi tek seferde anlaşılır kıl. “Perşembe birlikte bakalım mı?” çoğu durumda yeter. Arkasına aynı anlama gelen bir uygunluk sorusu ekleme.
+- Gönderenin iç notunu, karşı tarafın kusuru gibi yüzüne vurma. “Ekibiniz yine unutmasın diye” gibi bir ifade, toplantıda birlikte ele alınan bir sorunu suçlamaya çevirebilir.
 
-1. Konuyu dürüstçe söyleyen başlık
-2. İlişkiye uygun hitap
-3. Gerçek bağlam veya amaç
-4. Ana talep, karar ya da haber
-5. Yalnızca harekete geçmek için gereken ayrıntı
-6. Tarih, seçenek, yedek yol veya kolay yanıt biçimi
-7. Orantılı teşekkür, kapanış ve imza
+## İlk kez yazıyorsan
 
-Bu bir doldurma şablonu değildir. Aynı bilgi daha doğal biçimde iki cümlede kurulabiliyorsa yedi parçayı görünür kılma. İlk telefon ekranında mesajın neden geldiği ve alıcıdan ne beklendiği anlaşılmalı.
+Aranızdaki ilişkiyi, neden şimdi yazdığını ve karşı taraftan bir şey isteyip istemediğini belirle. Yakınlık, tanışıklık, önceki konuşma, başarı, ihtiyaç veya aciliyet uydurma. İmza bilgisi verilmediyse isim icat etme. Alıcının ilk okumada ne hakkında yazdığını anlayabilmesi yeter.
 
-### Talebi cevaplanabilir yap
+## Bir şey istiyorsan
 
 - Tek bir ana istek kullan. Birden çok bağımsız iş varsa numaralandır.
 - Eylemi, kişiyi, mutlak tarihi, saati, saat dilimini ve biçimi gerektiği ölçüde açıkça yaz: `Taslağı 13 Ağustos Perşembe 15.00'e kadar Word üzerinde yorumlayabilir misiniz?`
 - Talebin gerekçesi alıcının önceliklendirmesine yardım ediyorsa bir cümleyle söyle.
 - Gerçek bir seçenek varsa çıkış yolu ver: `Bu hafta mümkün değilse haber vermeniz yeterli.`
 - Ek veya bağlantıyı, işe yaradığı cümlede an.
-- Üç veya daha fazla paralel maddeyi listele; geri kalanını kısa paragraflar halinde tut.
+- Listeden yararlanmak işi kolaylaştırıyorsa kullan. Kısa yazışmalarda düz metin yeter.
 
-Kibar görünmek için talebi sisleme. Düşük yük ve yakın ilişkide doğrudanlık doğal olabilir; statü farkı, yük veya hassasiyet arttıkça `uygunsanız`, soru biçimi ve kısa gerekçe kullan. Türkçe talep araştırması, yüksek yükte uzlaşımsal dolaylılığın sıklaştığını gösterir; bunu mekanik bir nezaket kotasına çevirme.
+Alıcıdan zor bir şey istiyorsan gerekçeni açıkla ve yanıt vermesine alan bırak. Yerleşik bir samimiyet varsa konuştuğunuz dilde yaz.
 
 ## Konu satırı ve ön izleme
 

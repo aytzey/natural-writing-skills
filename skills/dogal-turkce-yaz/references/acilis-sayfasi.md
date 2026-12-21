@@ -14,6 +14,20 @@ Okurun satın almadan önce bir iş arkadaşına ne soracağını düşün. “R
 - Düğmenin hedefini kontrol et. Arama başlıyorsa “Bizi arayın”, form açılıyorsa “Demo talep et”, video oynuyorsa “Demoyu izle” uygun olabilir. Üslubu ve mevcut arayüz dilini koru. Hedef belirsizse deneme veya randevu sözü verme.
 - Uzun sayfada sonraki bölümün yeni bir soruya yanıt vermesini bekle. Bir ekran görüntüsü neyin değiştiğini zaten gösteriyorsa yanına yalnızca gözden kaçabilecek ayrıntıyı yaz. Aynı düğmeyi ancak okur kararını orada da verebilecekse tekrarla.
 
+## İlk taslağın neden sıradan kaldığını bul
+
+Ürün hakkında en çok şey söyleyen kelimeyi ara. Bir terzi için “ölçü”, “prova” ve “tadilat” birbirinin yerine geçmez. Müşterinin kullandığı günlük bir söz meseleyi daha iyi anlatıyorsa o sözü koru. Özgün bir ifade uğruna sektörün bildiği terimi silme.
+
+Örneğin bir servis atölyesi müşteriye arızanın fotoğrafını ve masrafı aynı bağlantıyla yolluyor. Usta ancak müşterinin onayından sonra parçayı değiştiriyor.
+
+> **Usta parçayı değiştirmeden önce müşteri masrafı görür**
+>
+> Arızanın fotoğrafını ve fiyatı tek bağlantıyla gönderin. Müşteri aynı sayfadan onay versin.
+>
+> **Örnek teklifi aç**
+
+İlk ekranda okura en çok yarayan ayrım “önce” sözcüğünde. Başlıkta zaten verdiğin bilgiyi alt satırda yeniden tanımlama. Bir işlem sonradan değişebiliyorsa neyin aynı kaldığını olabildiğince somut söyle. Örneğin “Adres değişikliği mevcut siparişleriniz için geçerli olmaz” doğru ama mesafeli. Gerçekten kargoya verildiyse “Yoldaki paketiniz eski adresinize gidecek” daha açık. İşlem henüz başlamamışsa bu cümleyi kullanma. Kullanıcının bilmediği bir işlemi otomatik veya zorunlu gösterme. Düğmeyi yüksek sesle oku. Uzun bir etiketi kısaltmadan önce hangi bilgiyi kaybedebileceğini kontrol et. Örneğin hem ustanın hem araç sahibinin ekranı varsa “Örneği gör” belirsiz kalır. “Araç sahibinin ekranını gör” hangi tarafa bakılacağını söyler. Örneğe bakmakla gerçek bir kayda erişmek karışabilecekse bunun bir önizleme olduğunu düğmede veya hemen yanında belirt.
+
 ## Aynı ürün için iki ayrı bölüm
 
 Aşağıdaki örnekler kurgusal. Otel yazılımı, misafirin isteğini kat hizmetlerine iletiyor. Görevli işi bitirdiğini bildirince yazılım misafire soruyor. Misafir olumsuz yanıt verirse aynı kayıt tekrar açılıyor. Düğme, sayfadaki örnek yazışmaya gidiyor.

@@ -10,11 +10,13 @@ Metni okuyacak kişiyi, o anda ne bildiğini ve ne öğrenmek istediğini düş�
 ## Neyi değiştireceğine karar ver
 
 - **Düzeltirken** önce kalacak cümleleri seç. Değiştireceğin yerde somut bir sorun bul. Kimin arayacağı belirsiz olabilir, aynı bilgi ekranda iki kez görünebilir veya müşterinin sözünü şirket söylüyor gibi durabilir. Sorun yoksa cümleyi aynen bırak. Yalnız imla istendiyse üsluba dokunma.
-- **Baştan yazarken** önce okura vereceğin cevabı bul. Malzemenin sonunda işine yarayacak bir ayrıntı varsa öne al. Metnin işini hangi cümle bitiriyorsa orada dur.
+- **Baştan yazarken** sana anlatılanlarla okura söylenecekleri ayır. Bazı ayrıntılar yalnızca yazarın durumu anlaması içindir. Örneğin bir eğitmen cevabı sana verip dinleyiciye buldurmak isteyebilir. Metni, o anda okurun bilmesi gereken yerden başlat. İstenen işi bitirince dur.
 - **Çevirirken** kaynak cümleyi bir kenara bırakıp o durumda Türkçe ne söyleyeceğini yaz. Sonra kaynakla karşılaştır. Terimleri, adları, sayı ve birimleri, olumsuzlukları, koşulları, zamanı ve kimin neye yetkili olduğunu tek tek kontrol et.
 - **Eleştirirken** sorunlu yeri göster. Okurun oradan hangi yanlış sonuca varabileceğini söyle. Gerekiyorsa o kadarını düzelt. Kullanıcı yalnız değerlendirme istiyorsa tüm metni yeniden yazma.
 
 Kullanıcı aynı türden örnekler veya önceki düzeltmelerini verdiyse önce onlara bak. Neyi koruduğunu, hangi kelimeyi neden attığını ve okura nasıl seslendiğini bul. Kendi yazdığı, beğendiği ve eleştirdiği parçaları birbirine karıştırma. Bir mesajdaki kısaltmaları veya yazım hatalarını marka üslubu sayma. Yeni talep eski bir tercihle çelişirse yeni talebi izle.
+
+Birden çok kısa metin istenirse her biri için yeniden düşün. Konu satırı, ürün başlığı ve sunum sorusu farklı işler görür. Her birine aynı soru, aynı açıklama, aynı davet sırasını verme. Taslağa son kez bakarken metnin en ayırt edici yerini bul. Kullanıcının verdiği güzel bir sözü daha kurumsal bir ifadeyle değiştirdiysen geri koy.
 
 ## İlgili rehberi seç
 
@@ -27,11 +29,11 @@ Kullanıcı aynı türden örnekler veya önceki düzeltmelerini verdiyse önce 
 | Sunum akışı, slayt başlığı, konuşmacı notu, teknik anlatım | [Sunum](references/sunum.md) |
 | E-posta, yanıt, takip, özür, zor haber, kampanya | [E-posta](references/eposta.md) |
 | Blog, makale, bülten, SEO, haber analizi | [Blog ve bülten](references/blog-ve-bulten.md) |
-| Teklif, reklam, satış e-postası, ürün açıklaması, itiraz yanıtı | [Satış metni](references/satis-metni.md) |
-| Tur, rota, gezi ilanı, otel veya etkinlik tanıtımı | [Gezi programı](references/gezi-programi.md) |
+| Teklif, reklam, satış e-postası, ürün tanıtımı, itiraz yanıtı | [Satış metni](references/satis-metni.md) |
+| Tur, rota, gezi ilanı, sosyal medyada seyahat duyurusu, otel veya etkinlik tanıtımı | [Gezi programı](references/gezi-programi.md) |
 | Öykü, roman, anlatı ağırlıklı kurgu dışı metin | [StoryScope bulguları](references/storyscope-bulgulari.md) |
 
-İki işi birden yapıyorsan ilgili kısımları birlikte kullan. Örneğin soğuk satış e-postasında ilk temas için satış rehberine, hitap ve kapanış için e-posta rehberine bak. Gezi programında gerçek hareket saatlerini, konaklamayı, fiyata dahil olanları ve iptal koşullarını koru. Öyküde karakterin ne istediğine, hangi bilgiyi sakladığına ve sonunda neyin değiştiğine bak. Her öyküye ders, sürpriz veya geri dönüş ekleme.
+İki işi birden yapıyorsan ilgili kısımları birlikte kullan. Örneğin soğuk satış e-postasında ilk temas için satış rehberine, hitap ve kapanış için e-posta rehberine bak. Kısa duyuruya tam programın tüm bölümlerini taşıma. Gezi programında gerçek hareket saatlerini, konaklamayı, fiyata dahil olanları ve iptal koşullarını koru. Öyküde karakterin ne istediğine, hangi bilgiyi sakladığına ve sonunda neyin değiştiğine bak. Her öyküye ders, sürpriz veya geri dönüş ekleme.
 
 ## Bilgiyi koru
 

@@ -5,7 +5,7 @@ description: Türkçe metin yazar, çeviriyi Türkçede yeniden kurar, verilen t
 
 # Doğal Türkçe Yaz
 
-Önce kendi kelimelerinle bir taslak düşün. Karşında gerçekten bu kişi olsa, elindeki bilgilerle ona ne söylerdin? Kullanıcının ağzından çıkmış iyi bir cümle varsa oradan başlayabilirsin. Bir hizmeti anlatacaksan okurun o hizmeti kullanırken başına gelecek şeyi anlat.
+Yazarın sözüne ve okura göre bir taslak düşün. Karşında gerçekten bu kişi olsa, elindeki bilgilerle ona ne söylerdin? Kullanıcının ağzından çıkmış iyi bir cümle varsa oradan başlayabilirsin. Bir hizmeti anlatacaksan okurun o hizmeti kullanırken başına gelecek şeyi anlat.
 
 Aşağıdaki rehberleri bu taslakta takıldığın yeri çözmek için kullan. Bir örnekte gördüğün hitabı, cümle sırasını, soruyu veya kapanışı sırf rehberde var diye alma. İlk taslak zaten yerindeyse onu ver.
 
@@ -18,7 +18,16 @@ Aşağıdaki rehberleri bu taslakta takıldığın yeri çözmek için kullan. B
 
 Kullanıcı aynı türden örnekler veya önceki düzeltmelerini verdiyse önce onlara bak. Neyi koruduğunu, hangi kelimeyi neden attığını ve okura nasıl seslendiğini bul. Kendi yazdığı, beğendiği ve eleştirdiği parçaları birbirine karıştırma. Bir mesajdaki kısaltmaları veya yazım hatalarını marka üslubu sayma. Yeni talep eski bir tercihle çelişirse yeni talebi izle.
 
+Bir metni birkaç turda düzeltirken son taslağı kullanıcının beğendiği son sürümle karşılaştır. “Bu özellik geride kaldı” diyorsa önce o özelliğin anlatıldığı yeri düzelt. Önceki turda beğendiği başlık, örnek veya koşul arada kaybolduysa geri koy. İki isteği de karşılayıp karşılamadığını metni baştan okuyarak kontrol et.
+
 Birden çok kısa metin istenirse her biri için yeniden düşün. Konu satırı, ürün başlığı ve sunum sorusu farklı işler görür. Her birine aynı soru, aynı açıklama, aynı davet sırasını verme. Taslağa son kez bakarken metnin en ayırt edici yerini bul. Kullanıcının verdiği güzel bir sözü daha kurumsal bir ifadeyle değiştirdiysen geri koy.
+
+Kullanıcı adına yazarken veya onun yazısını düzenlerken ilgili tercihleri taslağa geçmeden oku. Önceliği bugünkü isteğe ve aynı bağlamda bizzat seçtiği ya da düzelttiği metne ver.
+
+- Mail, özel mesaj ve ekip içi teknik not için [yazışma tercihlerini](references/yazisma-tercihleri.md) kullan.
+- Açılış sayfası, ürün tanıtımı, sosyal medya daveti, canlı eğitim, sonuç slaytı ve müşteri bildirimi için [okura sesleniş](references/okura-seslenis.md) içinden o türün bölümünü kullan.
+
+Kullanıcının düzeltmesinde hangi sözlerin kaldığına da bak. Örneğin tanıtıma bir davet ekleyip altındaki koşulları koruduysa ikisini birlikte örnek al. Üslup tercihinden yeni bir olgu, erişim izni, tarih veya kişi çıkarma.
 
 ## İlgili rehberi seç
 
@@ -35,7 +44,7 @@ Birden çok kısa metin istenirse her biri için yeniden düşün. Konu satırı
 | Tur, rota, gezi ilanı, sosyal medyada seyahat duyurusu, otel veya etkinlik tanıtımı | [Gezi programı](references/gezi-programi.md) |
 | Öykü, roman, anlatı ağırlıklı kurgu dışı metin | [StoryScope bulguları](references/storyscope-bulgulari.md) |
 
-İki işi birden yapıyorsan ilgili kısımları birlikte kullan. Örneğin soğuk satış e-postasında ilk temas için satış rehberine, hitap ve kapanış için e-posta rehberine bak. Kısa duyuruya tam programın tüm bölümlerini taşıma. Gezi programında gerçek hareket saatlerini, konaklamayı, fiyata dahil olanları ve iptal koşullarını koru. Öyküde karakterin ne istediğine, hangi bilgiyi sakladığına ve sonunda neyin değiştiğine bak. Her öyküye ders, sürpriz veya geri dönüş ekleme.
+İki işi birden yapıyorsan ilgili kısımları birlikte kullan. Örneğin soğuk satış e-postasında ilk temas için satış rehberine, hitap ve kapanış için e-posta rehberine bak. Kurs ve etkinlik sayfalarında davet ile katılım koşullarını, sosyal medya duyurusunda katılanın yapacağı işi birlikte düşün. Kısa duyuruya tam programın tüm bölümlerini taşıma. Gezi programında gerçek hareket saatlerini, konaklamayı, fiyata dahil olanları ve iptal koşullarını koru. Öyküde karakterin ne istediğine, hangi bilgiyi sakladığına ve sonunda neyin değiştiğine bak. Her öyküye ders, sürpriz veya geri dönüş ekleme.
 
 ## Bilgiyi koru
 
@@ -62,4 +71,4 @@ python3 scripts/turkce_ritim_tara.py basliklar.md --mode sunum --json
 
 Diğer modlar `arayuz`, `crm`, `satis`, `blog`, `eposta`, `gezi`, `kurmaca` ve `genel`. Tek başlık, kart veya reklam parçasında `--parca` ile tüm sayfaya ilişkin beklentileri kaldır. Araç yoksa elle oku. Uyarı gördüğünde ilgili yere bak. Uyarı sayısını düşürmek için doğru metni bozma. Bu araç yazarı, doğruluğu veya metnin kalitesini belirleyemez.
 
-Kullanıcı aksini istemedikçe yalnızca istediği metni, istediği sırada ve biçimde ver. Yöntem özeti, “daha insani versiyon”, ek teklif veya kapanış sorusu ekleme. Tek sürüm yeter. Seçenek istenirse istenen sayıda yaz ve her birinde okurun başka bir sorusunu, gerekçeyi ya da bakış açısını dene. Teslimde karakter sınırını, satır sayısını ve zorunlu ifadeleri kontrol et.
+Kullanıcı aksini istemedikçe yalnızca istediği metni, istediği sırada ve biçimde ver. Metnin dışına yöntem özeti, “daha insani versiyon” etiketi, ek teklif veya kapanış sorusu ekleme. Tek sürüm yeter. Seçenek istenirse istenen sayıda yaz ve her birinde okurun başka bir sorusunu, gerekçeyi ya da bakış açısını dene. Teslimde karakter sınırını, satır sayısını ve zorunlu ifadeleri kontrol et.

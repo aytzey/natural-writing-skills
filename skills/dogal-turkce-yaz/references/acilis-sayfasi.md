@@ -14,6 +14,16 @@ Okurun satın almadan önce bir iş arkadaşına ne soracağını düşün. “R
 - Düğmenin hedefini kontrol et. Arama başlıyorsa “Bizi arayın”, form açılıyorsa “Demo talep et”, video oynuyorsa “Demoyu izle” uygun olabilir. Üslubu ve mevcut arayüz dilini koru. Hedef belirsizse deneme veya randevu sözü verme.
 - Uzun sayfada sonraki bölümün yeni bir soruya yanıt vermesini bekle. Bir ekran görüntüsü neyin değiştiğini zaten gösteriyorsa yanına yalnızca gözden kaçabilecek ayrıntıyı yaz. Aynı düğmeyi ancak okur kararını orada da verebilecekse tekrarla.
 
+## Ürünün iki işi de ilk bakışta anlaşılıyor mu?
+
+Başlığı ve altındaki metni sayfanın devamını görmeden oku. Müşteriyle yazışan bir ürün için yalnızca yöneticinin hangi kararları verdiğini anlattıysan okur bunun bir onay ekranı olduğunu düşünebilir. Müşteriye kimin cevap verdiğini, arka planda kimin ne yaptığını ve müşterinin sonucu nasıl öğrendiğini aynı istek üzerinden anlatmayı dene.
+
+Örneğin bir kuru temizlemeci, belli bir saate kadar gelen teslimat değişikliklerini otomatik kabul ediyor olsun. İşletmecinin beğendiği başlık “Teslimat saatlerini siz belirleyin” ise başlığı koruyup altına şunu yazabilirsin.
+
+> Müşteriniz “Takım elbisemi yarın getirebilir misiniz?” diye yazdığında asistanınız uygun saatleri kendisine gönderir. Mesaj saat beşten sonra gelirse önce size danışır, cevabınızı da müşterinize iletir.
+
+Buradaki saat ve yetki bu örneğe ait. Ürün yalnızca bir cevap hazırlıyorsa “müşteriye gönderir” deme. Görüşmenin tamamını sayfaya koyman da gerekmez. İlk iki cümle okurun sorusunu yanıtlıyorsa ayrıntıları ilgili bölüme bırak.
+
 ## Sayfayı okuyacak kişi hangi kararı veriyor?
 
 Bir özelliği anlatan sayfada, ürünü kullananla satın alma kararını veren kişi farklı olabilir. İşlemi yapanın bütün adımlarını müdüre tarif etmeden önce o kişinin bilmek istediği sonucu ara. Bunu anlamanın bir yolu ürünü bir adım erken durdurmak. O anda yapılmış olan ne, hâlâ bekleyen ne? Başlık ikincisini de olmuş gibi gösteriyorsa değiştir.

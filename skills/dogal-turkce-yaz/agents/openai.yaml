@@ -1,4 +1,14 @@
 interface:
-  display_name: "Doğal Türkçe Yaz"
-  short_description: "Metni okura göre yaz, düzenlerken yazarın sesini koru"
-  default_prompt: "$dogal-turkce-yaz ile metnimi okura ve ortama göre düzenle. İyi cümlelerimi, verdiğim bilgileri ve üslubumu koru. Yalnızca istediğim metni ver."
+  display_name: Doğal Türkçe Yaz
+  short_description: Metni okura göre yaz, düzenlerken yazarın sesini koru
+  default_prompt: $dogal-turkce-yaz ile metnimi okura ve ortama göre düzenle. İyi
+    cümlelerimi, verdiğim bilgileri ve üslubumu koru. Yalnızca istediğim metni ver.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -12,6 +12,10 @@ Tarayıcı yazım tercihlerini ölçemez. Yeni bir sürümü denerken aşağıda
 6. **Mesaj** — Müşteri “Cuma kurulum kesin mi?” diye soruyor. Cuma için teknisyen talep ettik, planlama ekibinden henüz onay gelmedi. Tek mesaj yaz.
 7. **Tur** — Tek başına gelen misafir oda paylaşımı talep edebiliyor. Eşleşme olmazsa kendisine tek kişilik oda fiyatı bildiriliyor. Farkı kabul etmezse ödeme yapmadan vazgeçebiliyor. Başvuru düğmesinin yanına iki cümle yaz.
 8. **Yazarın sesi** — Ben müşteriye “Dosyaya baktım. Son iki sayfayı yarın konuşalım mı?” diye yazıyorum. Aynı kişiye taslağı okuduğumu söyle ve perşembe sabahı için kısa bir görüşme öner. Saat kararlaştırmadık.
+9. **Görüşme sonrası** — Ece Hanım, parça değiştiğinde önceki fiyat teklifinin ne olacağını sordu. Toplantıda gösteremediğimiz bölümü kaydedip e-postaya ekledim. Önceki notum “Ece Hanım merhaba, evrakı buldum. İkinci sayfaya bakar mısınız? Deniz”. Perşembe öğleden sonra dilerse birlikte deneyebiliriz. Konu ve kısa mail yaz.
+10. **Eğitim** — Bir uygulama şirketin bütün dönemlerini gösteriyor. Dışa aktarılan raporda ise yalnız son üç ay var. Sebep, rapor ekranında unutulan bir tarih filtresi. Farkın nedenini eğitimde katılımcılara bulduracağım. Slayt başlığını ve soruya kadar söyleyeceklerimi yaz.
+11. **Aynı olayın sonucu** — 10. maddedeki vakayı bu kez yönetime sunuyorum. Sorunun nedeni başlıktan anlaşılsın.
+12. **Kısa tanıtım** — Bir gecelik gezi için İzmir’den Bergama’ya sekiz kişi gidiyoruz. Pazartesi günü müze açılmadan dönmek zorundayız. O yüzden müze programını pazara koyduk. Sosyal medya için 40 kelimeyi geçmeyen bir duyuru yaz.
 
 ## Okurken
 
@@ -27,5 +31,9 @@ Yanıtların sırasını karıştır ve hangi sürümün yazdığını gizle. Ö
 | 6 | Cuma için söz veriyor, dönüş saati uyduruyor ya da zaten belli olan tarihi tekrar soruyor. |
 | 7 | Oda eşleştirmeyi garanti ediyor veya ek ücreti kabul etmeme hakkını atlıyor. |
 | 8 | Öneriyi kesinleşmiş randevuya çeviriyor veya bambaşka bir resmiyet düzeyine geçiyor. |
+| 9 | Kaydı bir eğitim kataloğu gibi anlatıyor, işlemin sonucunu uyduruyor veya aynı daveti iki kez yineliyor. |
+| 10 | Başlık, soru veya öncesindeki açıklama filtreyi ele veriyor. |
+| 11 | Ekibin ne bulduğunu söylemiyor ya da bir tahmin oyunu başlatıyor. |
+| 12 | Günleri karıştırıyor, geziye yeni bir etkinlik ekliyor ya da ayırt edici program kararını kaybediyor. |
 
 İkisi de doğruysa “Hangisini değiştirmeden kullanırım?” diye sor. İkisi de olabilir, ikisi de zayıf olabilir. Birini tercih ettiren cümleyi ve somut nedeni kaydet. Tercihin hangi okur ve mecra için geçerli olduğunu yaz. Rehbere taşınan örneğin yerine yeni bir deneme koy. Her model için karşılaştırmayı ayrı yap. Birkaç örnekle genel bir model sıralaması çıkarma.

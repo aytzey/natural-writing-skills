@@ -1,8 +1,24 @@
 # Gezi programı ve tur ilanı rehberi
 
-Bu dosyayı tur programı, rota sayfası, gezi ilanı, program kartı özeti, otel veya deneyim anlatımı ya da seyahat bülteni yazarken oku. Metin satış da yapıyorsa [satış rehberini](satis-metni.md) birlikte kullan. Hedef: okur iki günü gözünde canlandırsın ve "bana uyar mı, ücretin karşılığı ne" sorusunu bir okumada cevaplasın.
+## Tek paragraf veya sosyal medya duyurusu
 
-## Türün iskeletini koru, sesini değiştir
+Misafirin bir arkadaşına anlatacağı ayrıntıyı bul. Programdaki hangi seçimi o da önemserdi? Yemekten önce yüzmeye vakit kalması, dönüşte son vapura yetişmek zorunda olmamak veya yürüyüşün gölgede bitmesi gibi bir ayrıntı ancak kaynakta karşılığı varsa işe yarar.
+
+Örneğin tekne pazar günü 16.00’da dönüyor. Aynı gün bir sonraki vapur 19.00’da. Limanın bitişiğinde bir plaj var. Bu üç bilgiyi sırayla vermek yerine aralarındaki ilişkiyi anlatabilirsin.
+
+> Tekneden indiğimizde vapura daha üç saat var. Limanın hemen yanındaki plajda son bir kez denize girmek için vaktimiz olacak.
+
+Bu örnekte yüzmeye izin verildiği ve sürenin yettiği biliniyor. Yalnızca sefer saatlerini biliyorsan plajı veya etkinliği ekleme.
+
+**Kısa bir tanıtımda iki açılışı içinden dene.** Biri rotayı söylesin. Öbürü yolcunun bu geziyi seçmesine sebep olabilecek kararla başlasın. İkisini yan yana oku. Şehir adını değiştirince onlarca tura uyan açılışı ele. Ayrı başlık istenmediyse yazıya doğrudan gir.
+
+Örneğin bir turun özelliği vapurdan sonra yüzmeye vakit kalmasıysa “Ayvalık’tan yola çıkıyoruz” bilgisi metnin başka bir yerinde de durabilir. Birbirine bağlı kararları birlikte anlat. Gerekirse kronolojiyi boz. Sonunda şehir, hareket yeri, süre ve grup sayısı gibi gerekli bilgileri kontrol et.
+
+“Vaktimiz bol” gibi bir cümle eklemeden önce saati ve mesafeyi birlikte oku. Bu bilgilerin ne işe yaradığını anlatabiliyorsan duyguyu ayrıca tarif etmene gerek kalmayabilir. Anı, hava, koku veya hayalî misafir sözü icat etme.
+
+## Tam program, rota ve tur ilanı
+
+Metin bir satış teklifi de içeriyorsa [satış rehberindeki](satis-metni.md) ilgili bölüme bak. Okur geziyi gözünde canlandırabilsin ve ücretin neleri kapsadığını kolayca bulabilsin.
 
 Türkiye'de tur okuru belli blokları arar. 4 Kasım 2026'da okunan Ankara çıkışlı ilanların hepsinde aynı sıra vardı: hareket noktası ve saati, gün gün program, konaklama, dahil/hariç listesi, tek kişi farkı, kesinleşme ve iptal, rehber. FEST Travel gibi edebî sesli acenteler de bu iskeleti kullanıyor. Blokları yeniden icat etme; güven düzenden geliyor. İş, blokların içindeki sesi değiştirmek.
 

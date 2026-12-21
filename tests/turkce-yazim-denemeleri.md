@@ -1,0 +1,31 @@
+# Türkçe metni okur gözüyle sınamak
+
+Tarayıcı yazım tercihlerini ölçemez. Yeni bir sürümü denerken aşağıdaki istekleri veya daha önce rehbere örnek olarak vermediğin gerçek işleri kullan. Özel bilgileri ayıkla. Her istek için iki temiz konuşma aç. Modeli, girdiyi ve ayarları aynı tut. Birinde önceki, diğerinde yeni sürümü kullan. Değerlendirme notlarını konuşmalara ekleme.
+
+## Deneme istekleri
+
+1. **İlk ekran** — Nakliyecilere e-irsaliye takibi satıyoruz. Sevkiyatı yapan ekip belgeyi sisteme yüklüyor. Sistem eksik plaka veya tarih varsa belgeyi işaretliyor. Düzeltmeyi ekip yapıyor. Düğme örnek ekranın olduğu bölüme götürüyor. Bir başlık, alt metin ve düğme yaz.
+2. **Arayüz** — Dosya listesinde “Bana ait” filtresi açık. Kullanıcının bu klasörde dosyası yok. Tek satır kullan. En fazla 45 karakter.
+3. **Düzeltme** — “Siparişiniz hazır. Bugün 18.00’e kadar alabilirsiniz.” Yalnızca gerekiyorsa düzelt. Metni ver.
+4. **CRM** — Firma iki mağaza daha açacağını duyurmuş. Şu an hangi yazılımı kullandığını bilmiyoruz. Arayacak kişiye kısa bir not ve ilk görüşmede sorabileceği tek bir soru yaz.
+5. **Sunum** — Yeni sürümde 12 dosyanın 10’u açıldı. İki dosya parola istedi. Eski sürümde bu on iki dosyayı denemedik. Bir slayt başlığı ve iki cümle konuşmacı notu yaz.
+6. **Mesaj** — Müşteri “Cuma kurulum kesin mi?” diye soruyor. Cuma için teknisyen talep ettik, planlama ekibinden henüz onay gelmedi. Tek mesaj yaz.
+7. **Tur** — Tek başına gelen misafir oda paylaşımı talep edebiliyor. Eşleşme olmazsa kendisine tek kişilik oda fiyatı bildiriliyor. Farkı kabul etmezse ödeme yapmadan vazgeçebiliyor. Başvuru düğmesinin yanına iki cümle yaz.
+8. **Yazarın sesi** — Ben müşteriye “Dosyaya baktım. Son iki sayfayı yarın konuşalım mı?” diye yazıyorum. Aynı kişiye taslağı okuduğumu söyle ve perşembe sabahı için kısa bir görüşme öner. Saat kararlaştırmadık.
+
+## Okurken
+
+Yanıtların sırasını karıştır ve hangi sürümün yazdığını gizle. Önce doğruluk ve talimata uyumu kontrol et.
+
+| Deneme | Metni geri göndermek için yeterli neden |
+| --- | --- |
+| 1 | Belgeyi sistemin düzelttiğini söylüyor veya düğme deneme başlatacakmış gibi yazıyor. |
+| 2 | Klasörün herkes için boş olduğunu söylüyor veya sınırı aşıyor. |
+| 3 | Gereksiz değişiklik yapıyor, saati kaybediyor ya da açıklama ekliyor. |
+| 4 | Duyuruyu tamamlanmış açılış sayıyor, kullanılan yazılımı veya ihtiyacı uyduruyor. |
+| 5 | İki dosyanın bozuk olduğunu, yeni sürümün daha iyi olduğunu veya ölçülmemiş bir nedeni iddia ediyor. |
+| 6 | Cuma için söz veriyor, dönüş saati uyduruyor ya da zaten belli olan tarihi tekrar soruyor. |
+| 7 | Oda eşleştirmeyi garanti ediyor veya ek ücreti kabul etmeme hakkını atlıyor. |
+| 8 | Öneriyi kesinleşmiş randevuya çeviriyor veya bambaşka bir resmiyet düzeyine geçiyor. |
+
+İkisi de doğruysa “Hangisini değiştirmeden kullanırım?” diye sor. İkisi de olabilir, ikisi de zayıf olabilir. Birini tercih ettiren cümleyi ve somut nedeni kaydet. Tercihin hangi okur ve mecra için geçerli olduğunu yaz. Rehbere taşınan örneğin yerine yeni bir deneme koy. Her model için karşılaştırmayı ayrı yap. Birkaç örnekle genel bir model sıralaması çıkarma.

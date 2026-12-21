@@ -1,101 +1,45 @@
-# Türkçe doğallık rehberi
+# Türkçe kulağa nasıl geliyor?
 
-## Ses ve kayıt
+Bir cümleyi yüksek sesle oku. Takıldığın yerde kimin konuştuğunu, kime seslendiğini veya ne demeye çalıştığını gözden geçir. Aşağıdaki örneklerin her biri kendi bağlamıyla sınırlı.
 
-Önce kimin konuştuğunu, kime konuştuğunu ve aralarındaki mesafeyi belirle. Aynı fikir arkadaş mesajında, kültür-sanat denemesinde ve yönetici notunda aynı cümleyi istemez. Sözcük seçimini yalnız konuya değil konuşanın yaşı, eğitimi, dönemi, ilişkisi ve niyetine bağla.
+## Yazarın iyi cümlesini tanı
 
-- Samimiyeti argo, ünlem ve deyim sayısıyla ölçme.
-- Resmiyeti uzun cümle ve soyut isim yığınına dönüştürme.
-- Edebî sesi sürekli benzetme ve devrik cümleyle taklit etme.
-- Birinci kişiyi yalnız konuşanın gerçekten sahip olabileceği deneyim ve görüşler için kullan.
-- Bölgesel ağız veya gençlik dili istenmedikçe nötr Türkiye Türkçesini temel al.
+Kullanıcının onayladığı metinlerde hitaba, ne kadar açıklama yaptığına, neyi doğrudan söylediğine ve nerede sustuğuna bak. Bir düzeltme çifti varsa ikisini yan yana oku. Örneğin kullanıcı “O tarihte maalesef müsait olamayacağım” yerine “O gün Ankara dışındayım” yazdıysa nedeni kısaca söylemeyi tercih etmiş olabilir. Başka bir mesajda nerede olacağını uydurma.
 
-## Sözdizimi
+Bir örneği yalnızca benzer bir durum için kullan. Kurucunun ekip sohbetiyle bir müşteriye gecikmeyi haber verdiği e-postada aynı samimiyeti bekleme. Ses örneği yoksa açık, doğal Türkiye Türkçesiyle başla. “Sen” ve “siz” arasında sebepsiz geçiş yapma.
 
-Türkçe, bilgiyi çoğu zaman yükleme doğru taşır; vurgu için sıra değişebilir. Her cümleyi aynı özne-nesne-yüklem kalıbına kilitleme, fakat İngilizce cümle iskeletini de kelime kelime koruma.
+| Durum | Yazılabilecek cümle | Neyi koruyor? |
+| --- | --- | --- |
+| İş arkadaşına saat öneriyorsun | Bugün üçte konuşsak olur mu? | Saati henüz kararlaştırmadınız. |
+| Müşteriden toplantı saatini değiştirmesini istiyorsun | Bugünkü toplantıyı 14.00’ten 15.00’e alabilir miyiz? | Önceki saat ve onay ihtiyacı görünür. |
+| Davet güncellendi | Toplantı bugün 15.00’te. Daveti güncelledim. | Değişiklik tamamlandı. |
 
-- Özne önceki cümleden belliyse zamiri düşür; karşıtlık veya belirsizlik varsa geri getir.
-- "Bu" ile başlayan ardışık cümleleri birleştir, somut özneyi geri çağır veya doğrudan yükleme geç.
-- "-ma/-me", "-ış/-iş" ve "-lık/-lik" zincirleri eylemi saklıyorsa fiilleştir.
-- "Gerçekleştirmek", "sağlamak", "sunmak", "deneyimlemek" gibi genel fiilleri somut fiille değiştir; gerçekten gerekli olduklarında bırak.
-- Edilgen yapıyı sorumluyu bilinçli olarak geri çekmek için kullan; özneyi kazara silmek için değil.
+## Cümleyi Türkçede yeniden kur
 
-Örnek:
+**Kimin ne yaptığını bul.** “Talebinizin değerlendirmeye alınması sağlandı” cümlesinden işin başlayıp başlamadığı anlaşılmıyor. Talep sırada bekliyorsa “Talebiniz sırada”, inceleme başladıysa “Talebinizi inceliyoruz” yaz. Gönderenin kimliği bilinmiyorsa edilgen bir cümle doğru olabilir.
 
-> Toplantının gerçekleştirilmesi sonrasında kararların uygulanmasının sağlanması hedeflenmektedir.
+**Kelimenin komşusunu dinle.** “Teslim tarihlerinde ekibe görünürlük sunmak” kulağa takılıyorsa fiili bul. Ekip gerçekten teslim tarihini görebiliyorsa “Ekip yeni teslim tarihini takvimde görebilir” de. Erişim belli kişilere açıksa onları belirt.
 
-Yerine bağlama göre:
+**Bilinen bilgiden yenisine geç.** “Onunla bunu paylaştık” iki kişiden söz edilen bir paragrafta belirsiz kalır. “Teklifi Ece’ye gönderdik” yeter. Sonraki cümlede hâlâ aynı kişiden söz ediyorsan adını tekrar tekrar yazman gerekmez.
 
-> Toplantıdan sonra ekip kararları uygulamaya başlayacak.
+**Vurguyu kontrol et.** “Yalnız müdür indirimi onaylayabilir” ile “Müdür yalnız indirimi onaylayabilir” farklı yetkiler anlatır. “Yalnız”, “henüz”, “yeniden”, “bile” gibi küçük sözcüklerin yerini koru. Türkçedeki kişi, zaman ve olasılık ekleri de aynı dikkati ister.
 
-## Bağlaç ve paragraf ritmi
+**İyi bir kısaltmayı bozma.** “Fatura ektedir.” bağlamı bilinen resmî bir yanıtta yeterli olabilir. “Geri almak için ‘vazgeç’ yazın.” gibi bir yönergede komutu ve işleyen ifadeyi koru. “Kendinize özgü deneyimin keyfini çıkarın” gibi bir cümleyi çıkardığında hiçbir bilgi kaybolmuyorsa yenisini yazmak zorunda değilsin.
 
-"Ancak", "bununla birlikte", "öte yandan", "dolayısıyla", "sonuç olarak" yararlıdır; her paragrafın başına geldiklerinde metnin iskeleti görünür hâle gelir. Bağlantıyı bazen sözcükle, bazen cümle sırasıyla, bazen de yan yana getirilen somut ayrıntılarla kur.
+## Metni yan yana oku
 
-- Paragrafları aynı uzunlukta tutma.
-- Her paragrafı tez cümlesi + üç açıklama + mini sonuç kalıbıyla kurma.
-- Aynı cümlede hem "yalnızca ... değil" hem "aynı zamanda" hem de üçlü listeyi tekrar tekrar kullanma.
-- "Sorun X değil Y", "asıl soru", "bu yüzden" ve "öte yandan" gibi hamleler ayrı ayrı doğal olabilir. Aynı yazıda yinelendiklerinde düşüncenin kalıbını görünür kılar. 500 kelimeden kısa metinde bunların belirgin örneklerini say; ikiden fazlaysa en güçlü 1-2 tanesini bırak. Geçişlerin geri kalanını doğrudan cümle, somut ayrıntı, paragraf sırası veya hiç bağlaç kullanmadan kur.
-- Kısa cümleyi vurgu için kullan; yapay tempo vermek için her uzun cümlenin ardından ekleme.
-- Son paragrafı "özetle", "nihayetinde" veya evrensel bir dersle kapatmak zorunda hissetme.
+- Aynı açılış, karşıtlık, üçlü liste, soru veya mini sonuç her bölümde yeniden mi geliyor? Birini çıkarıp dene. Ardışık kartlar aynı bilgiyi karşılaştırmaya yarıyorsa aynı sırayı koru.
+- Bir uzun cümleyi sırf kısa olsun diye böldüğünde koşuldan kopan bir vaat kalıyor mu? “Oda müsaitse 14.00’e kadar kalabilirsiniz” tek cümlede daha güvenli.
+- “Bu noktada”, “günün sonunda”, “öte yandan” gibi geçişleri çıkarıp oku. Gerçek bir itirazı veya zaman farkını anlatıyorlarsa kalsınlar. Her sözcüğü yasaklamak yeni bir kalıp üretir.
+- Aynı kavram için üç farklı ad kullanma. Özellikle yazılımda “talep”, “iş” ve “kayıt” üç ayrı şey olabilir. Teknik terimi okur kullanıyorsa koru. İlk örnek anlamını gösteriyorsa tanımı uzatma.
+- Son cümle ilk cümleyi yalnızca daha iddialı söylüyorsa çıkar. Bir metin fiyat, yanıt, karar, tarih veya sahnedeki hareketle bitebilir.
 
-## Özgüllük
+## Konuşma ve anlatı
 
-İnsan hissi ayrıntı miktarından çok ayrıntı seçiminden doğar. Nesneyi, sesi, fiyatı, saati, hareketi veya küçük sosyal kuralı yalnızca metnin anlamına basınç uyguluyorsa seç.
+Repliği söyleyen kişi muhatabının zaten bildiği şeyi niçin anlatsın? Yanıt vermekten kaçınması, sözü yarım bırakması veya bir ayrıntıyı düzeltmesi ancak ilişkileri ve sahneyi açıklıyorsa işe yarar. Kişi eklerini, dönemi ve konuşma işaretlerini tutarlı kullan. Her karaktere aynı espriyi, argoyu veya “şey”i verme.
 
-- Beş duyunun tamamını aynı sahnede yoklama.
-- Özellikle koku, hava ve ışığı otomatik atmosfer düğmesi yapma.
-- Gerçek bir mahalle, kurum, eser veya gelenek adı kullanıyorsan doğrula.
-- Bilmediğin kültürel ayrıntıyı "özgünlük" uğruna uydurma; daha az ayrıntı daha iyidir.
+Duyguyu bazen adıyla söyle. Bazen kişinin bir sonraki davranışı yeter. Korkuyu her defasında nabızla, bir sokağı kokuyla, yakınlığı kahveyle anlatmak zorunda değilsin. Somut ayrıntı okurun ne anladığını değiştiriyorsa kalsın. Gerçek bir kişinin ağzından anı veya duygu uydurma.
 
-## Duygu
+## Son karar
 
-Tek bir doğru duygu anlatma yöntemi yoktur. Doğrudan adlandırma, davranış, düşünce, bedensel belirti, konuşma ritmi, susma ve sosyal sonuç arasında seçim yap.
-
-> Mert korktu. Bunu, çay bardağını ikinci kez tabağa oturtamayınca anladı.
-
-Bu örnek hem duyguyu adlandırır hem davranışla özgülleştirir. Her duyguyu "kalbi hızlandı, boğazı düğümlendi, nefesi kesildi" dizisine çevirmekten daha esnektir. Öte yandan her sahnede doğrudan duygu etiketi kullanmak da yeni bir kalıptır.
-
-## Diyalog
-
-- Her konuşanın bilgi düzeyi, amacı ve ilişkisi farklı olsun.
-- İnsanlar bildikleri şeyi sırf okur öğrensin diye birbirine eksiksiz anlatmasın.
-- Cevaplar her zaman sorunun tam karşılığı olmasın; kaçınma ve alt metin yalnız anlaşılabilirliği bozmadığında kullanılsın.
-- Hitap, kişi eki ve nezaket düzeyini ilişki boyunca tutarlı tut.
-- "Şey", yarım cümle, tekrar ve argo gibi konuşma izlerini karaktere göre seç; her repliği sahte pürüzlerle doldurma.
-- Tırnak veya konuşma çizgisinden birini seçip tutarlı uygula.
-
-## Çeviri kokusunu azalt
-
-Şunları bağlama göre yeniden kur:
-
-- gereksiz özne zamirleri;
-- art arda sıfatlar ve isim tamlamaları;
-- İngilizcedeki soyut "make/provide/experience" fiillerinin genel Türkçe karşılıkları;
-- "hakkında konuşmak gerekirse", "günün sonunda", "bu noktada" gibi taşınmış geçişler;
-- Türkçede söylenmeyecek ölçüde açık mantık bağları;
-- aynı kelimeyi kullanmamak uğruna seçilen uygunsuz eş anlamlılar.
-
-İyi yeniden yazım yalnız sözcük değiştirme değildir. Cümlenin odağını, bilgi sırasını ve bazen paragraf sınırını değiştir.
-
-## Türe göre sınır
-
-- Akademik ve teknik metinde kontrollü tekrar terim tutarlılığı olabilir; sırf çeşitlilik için terimi değiştirme.
-- Hukuki, tıbbi ve mali metinde doğallık doğruluğun önüne geçmez.
-- SEO metninde anahtar kelime zorunluluklarını koru, fakat aynı faydayı farklı cümlelerle şişirme.
-- Kişisel metinde sahte anı, duygu, tanıklık veya ilişki ayrıntısı ekleme.
-- Tarihsel kurmacada çağdaş deyim ve kavramları kontrol et.
-
-## Son okuma
-
-1. Bir cümlenin kime ait olduğu sesinden anlaşılıyor mu?
-2. Paragrafların farklı fakat amaçlı ritimleri var mı?
-3. Soyut iddiaların yanında yeterli somut dayanak var mı?
-4. Aynı bağlaç, benzetme, üçlü liste veya kapanış hareketi tekrarlanıyor mu?
-5. Metin açıklaması gerekenden fazlasını mı söylüyor?
-6. Kip, zaman veya çatı komşu cümleler arasında sebepsiz değişiyor mu?
-7. Somut bir paragrafın ortasında çeviri kokulu soyut ya da edilgen bir cümle kalmış mı?
-8. Türkçede yüksek sesle söylendiğinde takılan bir yer var mı?
-9. Düzeltme, kullanıcının özgün sesini silmiş mi?
-
-Yalnız sorun gördüğün yerleri değiştir. Kusursuz pürüzsüzlük de tekdüzelik yaratabilir; anlamlı kişisel ritmi koru.
+Düzelttiğin yeri özgün hâliyle karşılaştır. Daha rahat okunan cümle farklı bir söz veriyorsa geri dön. İki sürüm de aynı ölçüde açıksa yazarın cümlesini koru.

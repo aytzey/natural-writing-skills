@@ -145,12 +145,112 @@ NUMBER_CLAIM_RE = re.compile(
     re.IGNORECASE,
 )
 CTA_PATTERNS = {
-    "satın alma": re.compile(r"\b(?:satın al|sepete ekle|sipariş ver)\b", re.IGNORECASE),
-    "deneme": re.compile(r"\b(?:denemeyi başlat|ücretsiz dene|hemen dene|kaydol)\b", re.IGNORECASE),
-    "görüşme": re.compile(r"\b(?:demo iste|görüşme planla|randevu al|takvime ekle)\b", re.IGNORECASE),
-    "teklif": re.compile(r"\b(?:teklif iste|teklif al|fiyat al|bize ulaş|iletişime geç)\b", re.IGNORECASE),
-    "içerik": re.compile(r"\b(?:indir|örneği gör|raporu gör|karşılaştırmayı gör)\b", re.IGNORECASE),
+    "satın alma": re.compile(r"\b(?:satın al(?:ın)?|sepete ekle(?:yin)?|sipariş ver(?:in)?)\b", re.I),
+    "deneme": re.compile(
+        r"\b(?:denemeyi başlat(?:ın)?|(?:ücretsiz|hemen) dene(?:yin)?|kaydol(?:un)?)\b", re.I
+    ),
+    "görüşme": re.compile(
+        r"\b(?:demo (?:iste(?:yin)?|talep et|talep edin)|(?:demo|görüşme) planla(?:yın)?|"
+        r"randevu al(?:ın)?|takvime ekle(?:yin)?|bizi ara(?:yın)?)\b", re.I
+    ),
+    "teklif": re.compile(
+        r"\b(?:teklif iste(?:yin)?|(?:teklif|fiyat) al(?:ın)?|bize ulaş(?:ın)?|iletişime geç(?:in)?)\b", re.I
+    ),
+    "içerik": re.compile(
+        r"\b(?:indir(?:in)?|(?:örneği|raporu|karşılaştırmayı|demoyu|videoyu|"
+        r"örnek (?:yazışmayı|raporu)|nasıl çalıştığını|fiyatları) "
+        r"(?:gör(?:ün)?|izle(?:yin)?|incele(?:yin)?|göster))\b", re.I
+    ),
 }
+
+# Anlamı doğrulamak mümkün değil. Yalnızca yeniden okunacak sözü ve satırı göster.
+REVIEW_RULES = (
+    (
+        ("arayuz", "crm"), "kişi ve kayıt",
+        re.compile(r"\b(?:müşteri|kullanıcı|firma|kişi) (?:burada |listede |otomatik olarak ){0,2}"
+                   r"oluş(?:ur|tu|acak|uyor)\b", re.I),
+        "Kullanıcının hangi kaydı nerede göreceği anlaşılıyor mu?",
+    ),
+    (
+        ("arayuz", "crm", "landing", "satis"), "ekibe aktarılan iş",
+        re.compile(r"\b(?:iş|talep|görev) (?:[\w’'-]+ ){0,3}(?:servisine|hizmetlerine|"
+                   r"ekibine|departmanına|birimine|resepsiyona|mutfağa|bakıma|desteğe|muhasebeye) "
+                   r"açıl(?:ır|dı|ıyor|acak)\b", re.I),
+        "İşi kimin alacağını ve hangi aşamada olduğunu kontrol et.",
+    ),
+    (
+        ("crm", "landing", "satis", "arayuz"), "belirsiz istisna",
+        re.compile(r"\b(?:yalnız(?:ca)?|sadece) istisna(?:lar)? "
+                   r"(?:[\w’'-]+ ){0,3}(?:gider|iletilir|düşer|gönderilir)\b", re.I),
+        "Hangi durumda kime haber veriliyor?",
+    ),
+    (
+        ("landing", "satis"), "genel vaat",
+        re.compile(r"\b(?:süreçlerinizi (?:dönüştürün|optimize edin)|"
+                   r"geleceği (?:bugün|şimdi) (?:yaşayın|keşfedin)|"
+                   r"(?:işinizi|işletmenizi) (?:geleceğe|bir adım öteye) taşıyın)\b", re.I),
+        "Okura ürünün yaptığı hangi işi gösterebilirsin?",
+    ),
+    (
+        ("sunum",), "soyut sonuç",
+        re.compile(r"\b(?:sonucu|çıktısı|girdisi|yanıtı) (?:da |de )?"
+                   r"(?:bir )?(?:gözlemdir|veridir|sinyaldir|bulgudur)\b", re.I),
+        "Ne oldu ve hangi sonuç hâlâ bilinmiyor?",
+    ),
+    (
+        ("sunum",), "belirsiz ölçüm",
+        re.compile(r"\b(?:temiz|sağlıklı) (?:koşu|koşum|çalıştırma)\b", re.I),
+        "Deneyin koşulunu ve ölçülen sonucu ayır.",
+    ),
+)
+
+FENCE_RE = re.compile(r"^ {0,3}(`{3,}|~{3,})(.*)$")
+HEADING_RE = re.compile(r"^ {0,3}#{1,6}[ \t]+(.+?)(?:[ \t]+#+)?[ \t]*$")
+SLIDE_RE = re.compile(r"^\s*slayt\s+\d+\s*[.):\-–—]\s*(.+)", re.I)
+NUMBERED_RE = re.compile(r"^\s*\d+[.)]\s+(.+)")
+
+
+def heading_rows(text: str, mode: str) -> list[tuple[int, str]]:
+    """Markdown ve 'Slayt 1 — …' başlıklarını kaynak satırlarıyla birlikte tut."""
+    rows, numbered = [], []
+    for number, line in enumerate(text.splitlines(), 1):
+        if not line.strip():
+            continue
+        match = HEADING_RE.match(line)
+        if mode == "sunum":
+            match = match or SLIDE_RE.match(line)
+            item = NUMBERED_RE.match(line)
+            if item:
+                numbered.append((number, clean_markdown_line(item[1]).strip()))
+        if match:
+            rows.append((number, clean_markdown_line(match[1]).strip()))
+    # Slayt gövdesindeki madde işaretlerini ayrı slaytlar sanma.
+    if not rows and len(numbered) == sum(bool(line.strip()) for line in text.splitlines()):
+        return numbered
+    return rows
+
+
+def question_stats(rows: list[tuple[int, str]]) -> tuple[int, int, int]:
+    total = run = longest = first_line = 0
+    for index, (_, title) in enumerate(rows):
+        if title.rstrip(" ”’»\")").endswith("?"):
+            total += 1
+            run += 1
+            if run > longest:
+                longest = run
+                first_line = rows[index + 1 - run][0]
+        else:
+            run = 0
+    return total, longest, first_line
+
+
+def review_lines(text: str, mode: str) -> list[dict[str, object]]:
+    return [
+        {"line": number, "rule": rule, "match": match[0], "hint": hint}
+        for modes, rule, pattern, hint in REVIEW_RULES if mode in modes
+        for number, line in enumerate(text.splitlines(), 1)
+        for match in pattern.finditer(line)
+    ]
 
 
 def turkish_lower(text: str) -> str:
@@ -164,9 +264,22 @@ def read_text(source: str) -> str:
 
 
 def without_code_and_link_targets(text: str) -> str:
-    text = re.sub(r"```.*?```", " ", text, flags=re.DOTALL)
-    text = re.sub(r"!\[([^\]]*)\]\([^)]+\)", r"\1", text)
-    text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
+    # Satır numaraları kaynakla aynı kalsın. Kapanmamış blok dosya sonunda biter.
+    lines = []
+    fence = ""
+    for line in text.splitlines():
+        marker = FENCE_RE.match(line)
+        if fence:
+            if marker and marker[1].startswith(fence) and not marker[2].strip():
+                fence = ""
+            lines.append("")
+        elif marker:
+            fence = marker[1]
+            lines.append("")
+        else:
+            lines.append(line)
+    text = "\n".join(lines)
+    text = re.sub(r"!?\[([^\]\n]*)\]\([^)\n]+\)", r"\1", text)
     return re.sub(r"https?://[^\s)>]+", " ", text)
 
 
@@ -194,7 +307,7 @@ def coefficient(values: list[int]) -> float | None:
     return statistics.pstdev(values) / statistics.mean(values)
 
 
-def audit(text: str, mode: str = "genel") -> dict[str, object]:
+def audit(text: str, mode: str = "genel", *, partial: bool = False) -> dict[str, object]:
     visible = visible_text(text)
     prose = prose_only(text)
     words = WORD_RE.findall(visible)
@@ -229,12 +342,13 @@ def audit(text: str, mode: str = "genel") -> dict[str, object]:
     question_count = visible.count("?")
     exclamation_count = visible.count("!")
 
-    headings = [
-        match.group(1).strip()
-        for match in re.finditer(r"^#{1,6}\s+(.+?)\s*$", text, re.MULTILINE)
-    ]
+    cleaned = without_code_and_link_targets(text)
+    rows = heading_rows(cleaned, mode)
+    headings = [title for _, title in rows]
+    question_headings, longest_run, first_line = question_stats(rows)
+    findings = review_lines(visible, mode)
     generic_headings = [heading for heading in headings if GENERIC_HEADING_RE.fullmatch(heading)]
-    subject_match = re.search(r"^(?:Konu|Subject)\s*:\s*(.+?)\s*$", text, re.IGNORECASE | re.MULTILINE)
+    subject_match = re.search(r"^(?:Konu|Subject)\s*:\s*(.+?)\s*$", cleaned, re.IGNORECASE | re.MULTILINE)
     subject = subject_match.group(1).strip() if subject_match else None
     subject_words = len(WORD_RE.findall(subject)) if subject else None
     subject_chars = len(subject) if subject else None
@@ -243,16 +357,34 @@ def audit(text: str, mode: str = "genel") -> dict[str, object]:
     if paragraphs:
         first_paragraph_words = len(WORD_RE.findall(paragraphs[0]))
 
-    warnings: list[str] = []
+    warnings: list[str] = [
+        f"Satır {item['line']} · {item['rule']} · “{item['match']}”. {item['hint']}"
+        for item in findings
+    ]
+    if mode == "sunum":
+        # Eşikler yalnızca inceleme çağrısıdır. Soru-cevap bölümleri bilinçli olabilir.
+        if longest_run >= 4:
+            warnings.append(
+                f"Satır {first_line} ile başlayan {longest_run} başlık art arda soru. "
+                "Bu bir soru-cevap bölümü mü? Sonucu bilinen başlıkları gözden geçir."
+            )
+        elif len(rows) >= 6 and question_headings / len(rows) >= 2 / 3:
+            warnings.append(
+                f"{len(rows)} başlığın {question_headings} tanesi soru. "
+                "Sonucu veya kararı taşıyabilecek başlıklara bak."
+            )
+        if not rows and not partial and len(prose.splitlines()) >= 4:
+            warnings.append("Başlıklar ayırt edilemedi. Her başlığı ## ile veya Slayt 1 — biçiminde yaz.")
+
     if word_count < 500 and degil_count > 2:
         warnings.append(
             f"Kısa metinde 'değil' ailesi {degil_count} kez geçiyor; görünür X-değil-Y karşıtlıklarını elle ayır."
         )
     if word_count < 500 and len(signposts) > 2:
         warnings.append(
-            f"Kısa metinde {len(signposts)} açık yön levhası var; en güçlü 1-2 tanesini bırakmayı değerlendir."
+            f"Kısa metinde {len(signposts)} geçiş ifadesi var. Gereksiz olanları çıkarıp tekrar oku."
         )
-    if repeated_openings:
+    if repeated_openings and mode not in ("crm", "arayuz"):
         summary = ", ".join(f"{word}={count}" for word, count in repeated_openings.items())
         warnings.append(f"Tekrarlanan cümle başlangıçları: {summary}.")
     if pattern_counts["beden-duygu kalıpları"] > max(2, round(word_count / 250)):
@@ -262,9 +394,10 @@ def audit(text: str, mode: str = "genel") -> dict[str, object]:
 
     sentence_cv = coefficient(sentence_lengths)
     paragraph_cv = coefficient(paragraph_lengths)
-    if len(sentence_lengths) >= 8 and sentence_cv is not None and sentence_cv < 0.28:
+    check_rhythm = mode not in ("crm", "arayuz")
+    if check_rhythm and len(sentence_lengths) >= 8 and sentence_cv is not None and sentence_cv < 0.28:
         warnings.append("Cümle uzunlukları çok düzenli görünüyor; düşünce yüküne göre ritmi yeniden dinle.")
-    if len(paragraph_lengths) >= 4 and paragraph_cv is not None and paragraph_cv < 0.22:
+    if check_rhythm and len(paragraph_lengths) >= 4 and paragraph_cv is not None and paragraph_cv < 0.22:
         warnings.append("Paragraf uzunlukları birbirine çok yakın; işlevlerine göre sınırları yeniden değerlendir.")
 
     if mode == "eposta":
@@ -304,7 +437,7 @@ def audit(text: str, mode: str = "genel") -> dict[str, object]:
                 f"İlk paragraf {first_paragraph_words} kelime; kısa cevap, kapsam veya bahis daha erken görünebilir."
             )
 
-    if mode == "satis":
+    if mode in ("satis", "landing"):
         channel_pattern_counts = {
             name: len(pattern.findall(visible)) for name, pattern in SALES_PATTERNS.items()
         }
@@ -327,13 +460,9 @@ def audit(text: str, mode: str = "genel") -> dict[str, object]:
             warnings.append(
                 "Birden fazla CTA türü yarışıyor: " + ", ".join(cta_types) + ". Tek birincil sonraki adımı seç."
             )
-        if cta_count == 0:
+        if not partial and cta_count == 0:
             warnings.append(
-                "Belirgin bir CTA bulunmadı; metin okurdan eylem bekliyorsa aşamaya uygun tek sonraki adımı açıkla."
-            )
-        elif word_count >= 300 and cta_count == 1:
-            warnings.append(
-                "Uzun satış metninde CTA yalnız bir kez görünüyor; bu bir açılış sayfasıysa aynı birincil CTA ile kapanışı değerlendir."
+                "Tanıdık bir CTA bulunmadı. Düğmenin görünen metnini ve hedefini kontrol et."
             )
         if exclamation_count > 2:
             warnings.append(f"Satış metninde {exclamation_count} ünlem var; baskı ve yapay coşku etkisini kontrol et.")
@@ -385,7 +514,7 @@ def audit(text: str, mode: str = "genel") -> dict[str, object]:
                 f"{len(option_sentences)} cümle okura seçenek sayıyor (ya da + -ebilirsin); ortamı anlat, kararı okura bırak."
             )
         if word_count >= 200 and not REASON_RE.search(visible):
-            warnings.append("Hiçbir program kararının gerekçesi yok (çünkü, o yüzden, sebebi...); en az iki seçimi gerekçelendir.")
+            warnings.append("Belirgin bir gerekçe ifadesi bulunamadı. Programdaki önemli tercihlerin nedeni biliniyorsa belirt.")
 
     return {
         "mode": mode,
@@ -403,6 +532,11 @@ def audit(text: str, mode: str = "genel") -> dict[str, object]:
         "cta_types": cta_types,
         "cta_count": cta_count,
         "headings": headings,
+        "heading_count": len(rows),
+        "question_heading_count": question_headings,
+        "longest_question_run": longest_run,
+        "review_lines": findings,
+        "partial": partial,
         "generic_headings": generic_headings,
         "subject": subject,
         "subject_words": subject_words,
@@ -422,11 +556,16 @@ def print_text(result: dict[str, object]) -> None:
     )
     print(f"'değil' ailesi: {result['degil_family_count']}")
     signposts = result["signpost_openings"]
-    print("Yön levhaları: " + (", ".join(signposts) if signposts else "yok"))
+    print("Geçiş ifadeleri: " + (", ".join(signposts) if signposts else "yok"))
     for name, count in result["pattern_counts"].items():
         print(f"{name}: {count}")
     for name, count in result["channel_pattern_counts"].items():
         print(f"{name}: {count}")
+    if result["mode"] == "sunum":
+        print(
+            f"{result['heading_count']} başlık, {result['question_heading_count']} soru başlığı, "
+            f"art arda en çok {result['longest_question_run']} soru"
+        )
     if result["subject"]:
         print(
             f"Konu satırı: {result['subject_words']} sözcük / {result['subject_chars']} karakter"
@@ -447,12 +586,13 @@ def main() -> int:
     parser.add_argument("source", help="UTF-8 metin dosyası; stdin için -")
     parser.add_argument(
         "--mode",
-        choices=("genel", "eposta", "blog", "satis", "kurmaca", "gezi"),
+        choices=("genel", "eposta", "blog", "satis", "kurmaca", "gezi", "landing", "arayuz", "crm", "sunum"),
         default="genel",
         help="Mecraya özgü ek uyarıları etkinleştir",
     )
+    parser.add_argument("--parca", action="store_true", help="Satış veya sayfa parçasında eksik CTA uyarısını atla")
     parser.add_argument("--json", action="store_true", help="Sonucu JSON yaz")
-    parser.add_argument("--selftest", action="store_true", help="gezi modunun örnek metinlerde çalıştığını doğrula")
+    parser.add_argument("--selftest", action="store_true", help="Gezi ve kurmaca örneklerini doğrula")
     args = parser.parse_args()
     if args.selftest:
         cliche = "Siz değerli misafirlerimizle eşsiz Kapadokya'ya doğru yola çıkıyoruz. Matta uzanabilir ya da oturabilirsiniz. Dilerseniz dinlenebilir veya gezebilirsiniz."
@@ -478,7 +618,7 @@ def main() -> int:
         assert audit(body, "eposta")["dialogue_share"] is None
         print("selftest ok")
         return 0
-    result = audit(read_text(args.source), mode=args.mode)
+    result = audit(read_text(args.source), mode=args.mode, partial=args.parca)
     if args.json:
         print(json.dumps(result, ensure_ascii=False, indent=2))
     else:

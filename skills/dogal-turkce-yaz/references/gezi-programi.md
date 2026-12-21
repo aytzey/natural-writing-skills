@@ -6,16 +6,14 @@ Bu dosyayı tur programı, rota sayfası, gezi ilanı, program kartı özeti, ot
 
 Türkiye'de tur okuru belli blokları arar. 4 Kasım 2026'da okunan Ankara çıkışlı ilanların hepsinde aynı sıra vardı: hareket noktası ve saati, gün gün program, konaklama, dahil/hariç listesi, tek kişi farkı, kesinleşme ve iptal, rehber. FEST Travel gibi edebî sesli acenteler de bu iskeleti kullanıyor. Blokları yeniden icat etme; güven düzenden geliyor. İş, blokların içindeki sesi değiştirmek.
 
-## Ses: oraya gitmiş ve kararları vermiş ev sahibi anlatıyor
+## Programı hazırlayan kişinin diliyle yaz
 
-- Birinci çoğul şahıs ve hareket fiilleri (çıkıyoruz, geçiyoruz, yerleşiyoruz) türün doğal sesidir; kullan. Ama ardışık cümleler aynı kiple bitmesin; araya gerekçe, karşıtlık ve "senin" olan cümleler girsin.
-- Her bölümde en az bir gerekçe ver: neden bu saat, neden bu otel, neden atölye pazar günü. Gerekçe veren cümle, metni "karar vermiş biri" yazmış gibi okutur. "Kasım sonunda güneş 17.20'de batıyor; vadiye 16.15'te çıkmamızın sebebi bu."
-- Dezavantajı sakla­ma: yol uzun, kasım soğuk, otelde taş merdiven var, parça aynı gün eve gelmiyor. Bir dürüst cümle beş sıfattan daha ikna edici.
-- Yerine özgü ayrıntı kullan: kaynak sayfada, menüde, blogda veya haritada görülmüş, başka bir yere taşınamayan bilgi (kilin rengi nereden geliyor, restoranın otelin içinde olması, güneşin battığı saat).
-- Hitap markanın kararıdır; üst segment hizmette varsayılan "siz" ve kendinden "biz" diye söz eden ev sahibidir. "Sen" seçilmişse bile konuşma dili ara cümleleri ("iki saat daha uyuyorsun", "o kadar", "kilden korkma") metni insanileştirmez, laçkalaştırır. Yakınlık, misafirin işini düşünmüş olmaktan gelir: "Katılımın zorunlu olmadığı bu seans için önceden bir bilgiye ihtiyacınız yok; orada bulunmanız yeterli olacaktır."
-- Sahiplenme ekleri ("rehberimiz", "ustamız", "sofranız") ve ilgi cümlecikleri ("katılımın zorunlu olmadığı bu seans") akıcı ve özenli bir ses verir; isim-fiil zincirine dönüşmedikçe kullan.
-- Okura nasıl hissedeceğini söyleme; ne olacağını anlat, kararı ona bırak. "Huzur", "keyif" gibi sözcükler ölçülü kullanılabilir; şifa, terapi, iyileştirici güç gibi sağlık iddiaları kullanılmaz.
-- Kipleri karıştır: geniş zaman ("servis edilir", "sürer"), gelecek ("göreceksiniz", "yeterli olacaktır"), edilgen çatı ve isim cümleleri "-yor" dizisini kırar. 4 Kasım 2026 ölçümünde aynı programın üç sürümünde -yor ile biten cümle oranı %58, %40 ve %12 idi; okur ilk ikisini "hep -yor" diye okudu.
+- Markanın hitabını koru. Bir turda “Ankara’dan saat sekizde çıkıyoruz” diye başlayabilirsin. Birinci çoğul kişi, gerçekten o turu düzenleyen kişi veya ekibe ait olmalı. Gitmediğin yerde bulunmuş gibi anlatma.
+- Bir tercih okurun planını etkiliyorsa gerekçesini ver. Sabah neden erken yola çıkılıyor? Atölyede yapılan parçayı aynı gün almak mümkün mü? Yanıtı programdan veya işletmeden doğrula. Bilmediğin nedeni yakıştırma.
+- Uzun yol, dik merdiven, ortak banyo veya hava koşulu gibi bilinen güçlükleri saklama. Sırf metin inandırıcı görünsün diye bir güçlük uydurma.
+- Mekâna özgü bir ayrıntıyı güvenilir bir kaynaktan al. Örneğin restoranın otelin içinde olması, akşam yeniden yola çıkmak istemeyen biri için önemli olabilir.
+- Üst segmentte genellikle “siz” hitabı uygundur. “Atölyeye katılmak isterseniz önceden hazırlık yapmanıza gerek yok” gibi bir cümle yeter. Okura nasıl hissedeceğini söyleme. Sağlık veya terapi vaadi verme.
+- Art arda “çıkıyoruz, geziyoruz, dönüyoruz” demek programı tekdüzeleştiriyorsa yol süresi, bir seçim veya o güne özgü bir ayrıntıyla cümleyi yeniden kur. Sırf çeşitlilik için kipi değiştirme.
 
 ## Yüzey tarayıcısının yakalamadığı yapaylık belirtileri
 
@@ -27,7 +25,7 @@ Bunların hepsi, klişe ve kalıp listelerinden temiz geçen bir metinde bulundu
 4. **Ansiklopedi cümlesi.** "Avanos çömlekçiliğiyle bilinen bir ilçe." Çözüm: aynı yerle ilgili işe yarayan olgu; "Avanos'un kili Kızılırmak'tan geliyor, kırmızı rengi ondan."
 5. **Uyumluluk sesi anlatının içinde.** "Bunlar restoranın genel menüsünden örnekler." Çözüm: aynı sınırı okurun diliyle koy; "Menü mevsime göre değişiyor; kasımda ne olacağını teklifle göreceksin."
 6. **İsim listesiyle korunma.** "Oda, alan, uygulayıcı, menü, atölye ve bedel teyide bağlı." Gerekliyse tek yerde ve bir giriş cümlesiyle ("Açık konuşalım: ...").
-7. **Aynı sıcaklık.** Her paragraf aynı mesafeden, aynı tonla. Birinde gerekçe, birinde itiraf, birinde kısa bir yargı olsun.
+7. **Aynı sıcaklık.** Her paragraf aynı mesafeden, aynı tonla. Ulaşım ve ücret gibi konuları doğrudan söyle. Bir yer seçimini açıklarken gerekçeye yer aç.
 8. **Yapıştırılabilir cümle.** Testi: bu cümleyi başka bir acentenin ilanına koysam sırıtır mı? Sırıtmıyorsa metnin değil, türün cümlesidir.
 9. **Sahte samimiyet.** Konuşma dili şakaları ve "açık konuşalım" gibi jestler, kadansı düzeltmeden eklenirse metni bir alt segmente çeker. Önce kadansı ve gerekçeyi düzelt.
 10. **Talimat yığını.** Ne giyileceği, bavulun nereye konacağı anlatı paragrafına girmez; kısa pratik blokta bir cümle yeter.
@@ -51,14 +49,15 @@ Gezimall ve Gezgintur'daki 2021–2025 tarihli misafir yorumlarında rehberin an
 
 ## Teslim öncesi kontrol
 
-1. Program kararlarından en az ikisinin gerekçesi metinde mi?
-2. En az bir dezavantaj açıkça söylendi mi?
-3. Yalnız bu yere ait en az üç somut ayrıntı var mı?
+1. Okurun merak edeceği program kararları eldeki bilgiyle açıklanıyor mu?
+2. Bilinen güçlükler ve kısıtlar açıkça söylendi mi?
+3. Bu geziye özgü ayrıntılar doğrulanabiliyor mu?
 4. Koşul ve teyit sözcükleri tek blokta mı toplandı?
 5. Seçenek sayan veya olgu dizisi olan paragraf kaldı mı?
 6. Başka bir acentenin ilanına yapıştırılabilecek cümle kaldı mı?
 7. Fiyat, tek oda farkı, dahil/hariç, kesinleşme ve iptal bir okumada bulunuyor mu?
-8. Yüksek sesle okununca ev sahibi gibi mi, broşür gibi mi?
+8. Tek başına katılacak biri oda paylaşımı, eşleşme olmazsa ne olacağı ve varsa ek ücret hakkında ihtiyaç duyduğu bilgiyi bulabiliyor mu?
+9. Programı hazırlayan kişi bunu bir misafire böyle anlatır mı?
 
 Tarayıcıyı `--mode gezi` ile çalıştır; klişe, koşul dağılımı, tekdüze -yor kipi, seçenek sayma ve gerekçe yokluğunu raporlar. Rapor puan değildir.
 

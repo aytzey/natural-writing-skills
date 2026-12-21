@@ -18,6 +18,8 @@ Bu depodaki Türkçe ve İngilizce yazma becerilerini incele ve ikisini de benim
 | Doğal Türkçe Yaz | [Türkçe ZIP](https://github.com/aytzey/natural-writing-skills/releases/latest/download/dogal-turkce-yaz.zip) | [Türkçe rehberler ve betik](skills/dogal-turkce-yaz) |
 | Write Natural English | [English ZIP](https://github.com/aytzey/natural-writing-skills/releases/latest/download/write-natural-english.zip) | [English guides and scripts](skills/write-natural-english) |
 
+ZIP bağlantıları son yayımlanan pakete gider. Türkçe rehberin en güncel hâli için [ana daldaki klasörü](skills/dogal-turkce-yaz) kullanın. Paket gerekiyorsa `skills/` içinden yalnızca `dogal-turkce-yaz` klasörünü ZIP olarak sıkıştırın.
+
 İstediğiniz dili indirin. İkisini de kullanacaksanız ZIP dosyalarını açmadan ayrı ayrı yükleyin. GitHub’ın **Code → Download ZIP** seçeneği tüm depoyu indirir.
 
 - **[ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)** içinde **Skills → Add → Upload from your computer** yolunu izleyin. Tarama tamamlanınca becerinin kurulu olduğunu kontrol edin.
@@ -43,4 +45,16 @@ Yeni bir oturum açın. Codex’te `$dogal-turkce-yaz` veya `$write-natural-engl
 
 > Use Write Natural English to make this email sound warmer. Keep the deadline. “I am writing to kindly request that you provide your feedback on the draft by Friday.”
 
+## Türkçe sayfa, arayüz ve sunum örnekleri
+
+- [Açılış sayfası](skills/dogal-turkce-yaz/references/acilis-sayfasi.md) için 12 Türkçe örneği inceleyin. İlk ekranı yazarken düğmenin nereye gittiğini de söyleyin.
+- [Arayüz ve CRM](skills/dogal-turkce-yaz/references/arayuz-ve-crm.md) için kullanıcının gördüğü ekranı ve işlemin hangi aşamada olduğunu belirtin.
+- [Sunum](skills/dogal-turkce-yaz/references/sunum.md) için başlıkları, dinleyiciyi ve varsa konuşma notlarını verin.
+
+> Doğal Türkçe Yaz ile şu bildirimi düzelt. “İade işleminiz başarıyla gerçekleştirildi.” Yalnızca talebi aldık, iadeyi henüz onaylamadık. Tek cümle ver.
+
 Her iki beceri de uzun metinlerde tekrarları ve kalıplaşmış ifadeleri görmek için Python 3 varsa yerel bir betik kullanır. Python yoksa aynı kontrolleri metni okuyarak yapar.
+
+Türkçe tarayıcıda `--mode landing --parca` tek başlığı veya kartı, `--mode arayuz` ve `--mode crm` kısa metinleri inceler. `--mode sunum` başlıkları Markdown, “Slayt 1 — …” veya yalnızca numaralı başlıklardan oluşan bir liste olarak okur. Uyarılar editöre hangi satıra bakacağını söyler.
+
+Depo kökünde `python3 -m unittest discover -s tests -v` komutuyla otomatik testleri çalıştırabilirsiniz. Yazının sesini ve anlamını değerlendirmek için [karşılaştırmalı yazım denemelerini](tests/turkce-yazim-denemeleri.md) kullanın.

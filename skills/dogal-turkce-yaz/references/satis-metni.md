@@ -26,11 +26,9 @@ Yazmadan önce çöz veya varsayımı görünür işaretle:
 
 Eksik istatistik, referans, müşteri adı, son tarih, indirim, stok, garanti, kişisel bilgi veya entegrasyon uydurma. Teklifi anlayacak kadar veri yoksa soru sor; metin iskeleti yine faydalıysa yer tutucu ve doğrulama bayrağı kullan.
 
-## İkna zincirini kur
+## Teklifi anlat
 
-Başlangıç modeli:
-
-`okur bağlamı → ilgili sorun/fırsat → mekanizma → sınırlı sonuç → kanıt/koşul → sonraki adım`
+Okur işine yarayacak bir örnek, bir maliyet hesabı ya da koşul arıyor olabilir. Hangisi kararını etkiliyorsa oradan başla. Kısa bir metne aşağıdaki konuların hepsini sığdırmaya çalışma.
 
 - Genel problem cümlesi yerine belirli bir durumda kimin ne yapmakta zorlandığını göster.
 - Her özelliği pratik sonucuna, oradan okurun bağlamındaki sonuca bağla. Mekanizmayı atlayıp büyük vaat üretme.
@@ -58,20 +56,7 @@ CTA, okurun hazır olmadığı bir taahhüdü zorlamasın:
 
 ## Açılış sayfası
 
-Varsayılan bilgi sırası:
-
-1. Okura özgü, sınırları belli sonuç
-2. Mekanizmanın kısa açıklaması
-3. Tek birincil CTA
-4. Uygun ve özgül kanıt
-5. Nasıl çalışır / teslimatlar
-6. Fiyat ve önemli koşullar
-7. İtirazlar, uygun/uygun değil profili ve risk azaltma
-8. Yeni baskı eklemeden tekrarlanan CTA
-
-İlk ekran marka tanınmasa da teklif, kimin için olduğu, sonuç ve sonraki adımı anlatmalı. Destekleyici derinliği kanıt, açıklama, teknik özellik ve SSS bölümlerine dağıt; ilk ekranı slogan yığınına veya tüm sayfayı tek yoğun bloğa çevirme.
-
-Tam uzunlukta bir açılış sayfasını, okur kanıtı ve koşulları gördükten sonra aynı birincil CTA ile kapat. Yeni bir eylem icat etme, CTA metnini eş anlamlılarla değiştirme ve son bölümde yeniden baskı kurma. Kullanıcı yalnız kahraman bölümü ya da kısa reklam bloğu istediyse bu tekrar gerekmez.
+[Açılış sayfası rehberinden](acilis-sayfasi.md) işine en yakın örneği seç. Markayı tanımayan biri ilk ekranda ne alacağını anlayabilsin. İtirazı, kanıtı ve önemli koşulu okurun karar vereceği yere koy. Düğmenin metnini açılacak sayfaya, forma veya aramaya göre yaz. Uzun bir sayfada aynı düğmeyi yeniden göstermek okura yardımcı oluyorsa adını koru. Tek başlık veya kısa reklam istendiyse sırf bu nedenle düğme ekleme.
 
 ## Teklif
 
@@ -95,9 +80,7 @@ Baymard'ın e-ticaret gözlemleri, eksik ürün bilgisinin terk edilmeye yol aç
 
 ## Soğuk erişim ve satış takibi
 
-Soğuk e-postada [e-posta rehberini](eposta.md) de oku. Omurga:
-
-`gözlenmiş iş bağlamı → ihtiyatlı uygunluk hipotezi → somut değer/kanıt → düşük sürtünmeli CTA`
+İlk temasta [e-posta rehberine](eposta.md) de bak. Yazma sebebini, alıcı hakkında gerçekten bildiğin bir ayrıntıyla açıkla. Elinde işe yarar bir örnek varsa paylaş. Yanıt almadan da tamamlanabilen bir iş için görüşme isteme.
 
 - Kişiselleştirme doğru, ilgili ve mahremiyete saygılı olsun. Teklifle ilgisiz bir sosyal medya ayrıntısı "kişiselleştirme" değil, dekoratif gözetimdir.
 - Alıcının sorunu kesin teşhis edilmiş gibi konuşma: `Şirketiniz kesin...` yerine kanıta bağlı, sınanabilir hipotez kur.
@@ -106,7 +89,7 @@ Soğuk e-postada [e-posta rehberini](eposta.md) de oku. Omurga:
 - Gong'un güncel yönetici verisindeki 1-4 sözcüklük konu ve 50-100 sözcüklük gövde yalnızca İngilizce, gözlemsel başlangıç değeridir. Esas kural: yeterli ilgili bağlam, sıfır dolgu.
 - İçeriksiz `öne çıkarıyorum`, `görmüş müydünüz?` takipleri yerine yeni kanıt, açıklama veya kolay karar yolu ekle.
 
-Canlı itirazda savunma konuşması yapma: itirazı kabul et, tek açıklayıcı soru sor, gerçek kaygıya kısa yanıt ver, kanıt sun ve çözülüp çözülmediğini kontrol et.
+Müşteri bir itiraz dile getirdiyse önce onu yanıtla. Örneğin yenileme bedelini sorana fiyatı ve koşulunu söyle. Soru ancak yanıt için gerekli bir bilgi eksikse işe yarar. Her mesajı yeni bir soruyla bitirme.
 
 ## Reklam
 
@@ -158,7 +141,7 @@ E-posta, SMS veya aramada İYS/izin durumu, gönderen kimliği ve kolay ret yolu
 
 ## Test ve son denetim
 
-Varyant istenirse en fazla iki güçlü seçenek üret ve her birinde yalnız bir anlamlı hipotezi değiştir: açı, kanıt, itiraz, teklif çerçevesi veya CTA. Rastgele eş anlamlı değişikliği A/B testi değildir.
+Seçenek istendiyse istenen sayıda üret. Her birinde açı, kanıt, itiraz veya teklif gibi anlamlı bir fark olsun. Bir A/B testi tasarlıyorsan diğer değişkenleri sabit tut.
 
 Birincil başarıyı nitelikli dönüşümle ölç; tıklamayı tek başına başarı sayma. İade, iptal, şikâyet, abonelikten çıkma ve uzun vadeli elde tutmayı koruyucu ölçüt yap. Nedensel sonuç için rastgele deney, önceden belirlenmiş hipotez ve metrik kullan.
 
